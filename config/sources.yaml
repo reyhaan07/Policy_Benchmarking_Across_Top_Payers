@@ -1,0 +1,72 @@
+# Public documents only. No login, no paid feed. Every URL is fetched after a robots.txt check.
+payers:
+  aetna:  {name: Aetna,            portal: "https://www.aetna.com/health-care-professionals/clinical-policy-bulletins.html", scope: national}
+  uhc:    {name: UnitedHealthcare, portal: "https://www.uhcprovider.com/en/policies-protocols/commercial-policies/commercial-medical-drug-policies.html", scope: national}
+  cigna:  {name: Cigna,            portal: "https://static.cigna.com/assets/chcp/resourceLibrary/coveragePolicies/index.html", scope: national}
+  anthem: {name: Anthem (Elevance), portal: "https://www.anthem.com/provider/policies/clinical-guidelines/",
+           scope: states, states: [CA, CO, CT, GA, IN, KY, ME, MO, NV, NH, NY, OH, VA, WI]}
+topics:
+  bariatric:        {name: Bariatric surgery, ncd: "57", lcd: ["33411","34576","35022"]}
+  blepharoplasty:   {name: Blepharoplasty and brow lift, lcd: ["33944","34028","34194","34411","34528","35004"]}
+  breast_reduction: {name: Breast reduction, lcd: ["35001","33428","35090","38914","39051","39506"]}
+  panniculectomy:   {name: Panniculectomy, lcd: ["33428","35090","38914","39051","39506"]}
+  varicose:         {name: Varicose vein treatment, lcd: ["33575","34082","34209","34536","39121"]}
+  tms:              {name: Transcranial magnetic stimulation, lcd: ["33398","34522","34641","34869","34998","36469","37086"]}
+  cochlear:         {name: Cochlear implants, ncd: "245"}
+  hbo:              {name: Hyperbaric oxygen, ncd: "12"}
+  vns:              {name: Vagus nerve stimulation, ncd: "230"}
+  bone_growth:      {name: Bone growth stimulators, ncd: "65", lcd: ["33796"]}
+  npwt:             {name: Negative pressure wound therapy, lcd: ["33821"]}
+  acupuncture:      {name: Acupuncture, ncd: "373"}
+documents:
+  - {payer: aetna, topic: bariatric, format: html, url: "https://www.aetna.com/cpb/medical/data/100_199/0157.html"}
+  - {payer: aetna, topic: blepharoplasty, format: html, url: "https://www.aetna.com/cpb/medical/data/1_99/0084.html"}
+  - {payer: aetna, topic: breast_reduction, format: html, url: "https://www.aetna.com/cpb/medical/data/1_99/0017.html"}
+  - {payer: aetna, topic: panniculectomy, format: html, url: "https://www.aetna.com/cpb/medical/data/200_299/0211.html"}
+  - {payer: aetna, topic: varicose, format: html, url: "https://www.aetna.com/cpb/medical/data/1_99/0050.html"}
+  - {payer: aetna, topic: tms, format: html, url: "https://www.aetna.com/cpb/medical/data/400_499/0469.html"}
+  - {payer: aetna, topic: cochlear, format: html, url: "https://www.aetna.com/cpb/medical/data/1_99/0013.html"}
+  - {payer: aetna, topic: hbo, format: html, url: "https://www.aetna.com/cpb/medical/data/100_199/0172.html"}
+  - {payer: aetna, topic: vns, format: html, url: "https://www.aetna.com/cpb/medical/data/100_199/0191.html"}
+  - {payer: aetna, topic: bone_growth, format: html, url: "https://www.aetna.com/cpb/medical/data/300_399/0343.html"}
+  - {payer: aetna, topic: npwt, format: html, url: "https://www.aetna.com/cpb/medical/data/300_399/0334.html"}
+  - {payer: aetna, topic: acupuncture, format: html, url: "https://www.aetna.com/cpb/medical/data/100_199/0135.html"}
+  - {payer: uhc, topic: bariatric, format: pdf, url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf"}
+  - {payer: uhc, topic: breast_reduction, format: pdf, url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/breast-reduction-surgery.pdf"}
+  - {payer: uhc, topic: panniculectomy, format: pdf, url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/panniculectomy-body-contouring-procedures.pdf"}
+  - {payer: uhc, topic: varicose, format: pdf, url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/surgical-ablative-procedures-venous-insufficiency-varicose-veins.pdf"}
+  - {payer: uhc, topic: tms, format: pdf, url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/transcranial-magnetic-stimulation.pdf"}
+  - {payer: uhc, topic: cochlear, format: pdf, url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/cochlear-implants.pdf"}
+  - {payer: uhc, topic: hbo, format: pdf, url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/hyperbaric-topical-oxygen-therapy.pdf"}
+  - {payer: uhc, topic: vns, format: pdf, url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/vagus-nerve-stimulation.pdf"}
+  - {payer: uhc, topic: bone_growth, format: pdf, url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/electrical-ultrasound-bone-growth-stimulators.pdf"}
+  - {payer: uhc, topic: npwt, format: pdf, url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/negative-pressure-wound-therapy.pdf"}
+  - {payer: uhc, topic: acupuncture, format: pdf, url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Acupuncture-Policy.pdf"}
+  - {payer: cigna, topic: bariatric, format: pdf, url: "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf"}
+  - {payer: cigna, topic: blepharoplasty, format: pdf, url: "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0045_coveragepositioncriteria_blepharoplasty.pdf"}
+  - {payer: cigna, topic: breast_reduction, format: pdf, url: "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0152_coveragepositioncriteria_reduction_mammoplasty_for_macromastia.pdf"}
+  - {payer: cigna, topic: panniculectomy, format: pdf, url: "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0027_coveragepositioncriteria_abdominoplasty_and_panniculectomy.pdf"}
+  - {payer: cigna, topic: tms, format: pdf, url: "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/en_mm_0383_coveragepositioncriteria_transcranial_magnetic_stimulation.pdf"}
+  - {payer: cigna, topic: cochlear, format: pdf, url: "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0190_coveragepositioncriteria_cochlear_and_auditory_brainstem_implants.pdf"}
+  - {payer: cigna, topic: hbo, format: pdf, url: "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0053_coveragepositioncriteria_hyperbaric_oxygen.pdf"}
+  - {payer: cigna, topic: vns, format: pdf, url: "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0350_coveragepositioncriteria_vagus_nerve_stimulation.pdf"}
+  - {payer: cigna, topic: bone_growth, format: pdf, url: "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0084_coveragepositioncriteria_bone_growth_stimulators.pdf"}
+  - {payer: cigna, topic: npwt, format: pdf, url: "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0064_coveragepositioncriteria_negative_pressure_vac.pdf"}
+  - {payer: cigna, topic: acupuncture, format: pdf, url: "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/cpg024_acupuncture.pdf"}
+  - {payer: anthem, topic: bariatric, format: html, url: "https://www.anthem.com/medpolicies/abc/active/gl_pw_d085821.html"}
+  - {payer: anthem, topic: breast_reduction, format: html, url: "https://www.anthem.com/medpolicies/abc/active/gl_pw_d073867.html"}
+  - {payer: anthem, topic: panniculectomy, format: html, url: "https://www.anthem.com/dam/medpolicies/abcbs/active/guidelines/gl_pw_d091801.html"}
+  - {payer: anthem, topic: cochlear, format: html, url: "https://www.anthem.com/medpolicies/abc/active/gl_pw_d083867.html"}
+  - {payer: anthem, topic: acupuncture, format: html, url: "https://www.anthem.com/medpolicies/abc/active/gl_pw_a050137.html"}
+  - {payer: anthem, topic: blepharoplasty, format: html, url: "https://www.anthem.com/medpolicies/abc/active/gl_pw_a051144.html"}
+  - {payer: anthem, topic: vns, format: html, url: "https://www.anthem.com/medpolicies/abc/active/gl_pw_e002906.html"}
+  - {payer: anthem, topic: hbo, format: html, url: "https://www.anthem.com/medpolicies/abc/active/gl_pw_d083866.html"}
+  - {payer: anthem, topic: npwt, format: html, url: "https://www.anthem.com/medpolicies/abc/active/gl_pw_e001129.html"}
+# Superseded versions kept to show what changed. Same public source.
+history:
+  - {topic: cochlear, ncd: "245", version: "2", url: "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=245&ncdver=2"}
+# Policies whose scope is narrower than the topic; excluded from the covered / not covered comparison.
+scope_notes:
+  uhc__tms: Covers physical-health uses only. TMS for depression sits in a separate behavioural-health policy.
+  cigna__npwt: Addresses disposable devices only. Standard pumps follow the member's benefit plan.
+  uhc__acupuncture: Reimbursement policy. Sets units per visit, not clinical coverage.

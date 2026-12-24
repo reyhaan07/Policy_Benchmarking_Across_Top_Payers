@@ -1,0 +1,8 @@
+# Values the first run of the rules returned where they differed from the label. Kept so the gain from tuning is visible.
+aetna__bariatric: {bmi_comorbid: 32}
+anthem__bariatric: {bmi_comorbid: 40}
+cigna__bariatric: {bmi_comorbid: 25}
+uhc__bariatric: {bmi_comorbid: 32}
+aetna__panniculectomy: {after_bariatric: 52}
+cms__blepharoplasty__34528: {decision: Not covered}
+cigna__acupuncture: {effective_date: null, policy_number: null}

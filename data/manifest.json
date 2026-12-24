@@ -1,0 +1,713 @@
+{
+ "aetna__acupuncture": {
+  "format": "html",
+  "last_checked": "2026-12-24",
+  "payer": "aetna",
+  "topic": "acupuncture",
+  "url": "https://www.aetna.com/cpb/medical/data/100_199/0135.html",
+  "versions": [
+   {
+    "bytes": 470177,
+    "fetched": "2026-12-24",
+    "file": "aetna__acupuncture__acdf07d95f9e.html",
+    "sha256": "acdf07d95f9e8c24e4b6a5f010b3404e30a1c87cdaa8e61b543e46b639f5b3c9"
+   }
+  ]
+ },
+ "aetna__bariatric": {
+  "format": "html",
+  "last_checked": "2026-12-24",
+  "payer": "aetna",
+  "topic": "bariatric",
+  "url": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
+  "versions": [
+   {
+    "bytes": 683030,
+    "fetched": "2026-12-24",
+    "file": "aetna__bariatric__2e39d444bdbd.html",
+    "sha256": "2e39d444bdbde4a96873351d0d52ad4567b4ee8dfc7d9d38760405556e0ef0cd"
+   }
+  ]
+ },
+ "aetna__blepharoplasty": {
+  "format": "html",
+  "last_checked": "2026-12-24",
+  "payer": "aetna",
+  "topic": "blepharoplasty",
+  "url": "https://www.aetna.com/cpb/medical/data/1_99/0084.html",
+  "versions": [
+   {
+    "bytes": 101013,
+    "fetched": "2026-12-24",
+    "file": "aetna__blepharoplasty__4a3a2990a68f.html",
+    "sha256": "4a3a2990a68f4a825ffa172c0522c0ec86cc6c0b7d12f55dffa56bcb3ff5c390"
+   }
+  ]
+ },
+ "aetna__bone_growth": {
+  "format": "html",
+  "last_checked": "2026-12-24",
+  "payer": "aetna",
+  "topic": "bone_growth",
+  "url": "https://www.aetna.com/cpb/medical/data/300_399/0343.html",
+  "versions": [
+   {
+    "bytes": 157187,
+    "fetched": "2026-12-24",
+    "file": "aetna__bone_growth__c8709b03965b.html",
+    "sha256": "c8709b03965ba6ab53c8eca4f826ce5ffbbc015e898bb98b70163acad63b9dfb"
+   }
+  ]
+ },
+ "aetna__breast_reduction": {
+  "format": "html",
+  "last_checked": "2026-12-24",
+  "payer": "aetna",
+  "topic": "breast_reduction",
+  "url": "https://www.aetna.com/cpb/medical/data/1_99/0017.html",
+  "versions": [
+   {
+    "bytes": 133911,
+    "fetched": "2026-12-24",
+    "file": "aetna__breast_reduction__7a341a8e2f98.html",
+    "sha256": "7a341a8e2f981118748af8044b3767de2267192f26bc95cde455c79aa7912c3c"
+   }
+  ]
+ },
+ "aetna__cochlear": {
+  "format": "html",
+  "last_checked": "2026-12-24",
+  "payer": "aetna",
+  "topic": "cochlear",
+  "url": "https://www.aetna.com/cpb/medical/data/1_99/0013.html",
+  "versions": [
+   {
+    "bytes": 302025,
+    "fetched": "2026-12-24",
+    "file": "aetna__cochlear__bc7fee5ba8c6.html",
+    "sha256": "bc7fee5ba8c645b96beb70acac7367e06e31e921d77a7ca5e38fd615f45dba65"
+   }
+  ]
+ },
+ "aetna__hbo": {
+  "format": "html",
+  "last_checked": "2026-12-24",
+  "payer": "aetna",
+  "topic": "hbo",
+  "url": "https://www.aetna.com/cpb/medical/data/100_199/0172.html",
+  "versions": [
+   {
+    "bytes": 468807,
+    "fetched": "2026-12-24",
+    "file": "aetna__hbo__0ee5b8944449.html",
+    "sha256": "0ee5b8944449a3e6a670ae54a41acc8f189ad067010a46c8cfabf64c92ff66c3"
+   }
+  ]
+ },
+ "aetna__npwt": {
+  "format": "html",
+  "last_checked": "2026-12-24",
+  "payer": "aetna",
+  "topic": "npwt",
+  "url": "https://www.aetna.com/cpb/medical/data/300_399/0334.html",
+  "versions": [
+   {
+    "bytes": 267877,
+    "fetched": "2026-12-24",
+    "file": "aetna__npwt__d95e5174049e.html",
+    "sha256": "d95e5174049ede5cb5d3ab30e2e827e05459cb82c2883c443d26ac3b07b14ea9"
+   }
+  ]
+ },
+ "aetna__panniculectomy": {
+  "format": "html",
+  "last_checked": "2026-12-24",
+  "payer": "aetna",
+  "topic": "panniculectomy",
+  "url": "https://www.aetna.com/cpb/medical/data/200_299/0211.html",
+  "versions": [
+   {
+    "bytes": 194735,
+    "fetched": "2026-12-24",
+    "file": "aetna__panniculectomy__33cff2d9764f.html",
+    "sha256": "33cff2d9764f634920b6670d889b443b2ab36e872248c08f4fab306f411e2e5b"
+   }
+  ]
+ },
+ "aetna__tms": {
+  "format": "html",
+  "last_checked": "2026-12-24",
+  "payer": "aetna",
+  "topic": "tms",
+  "url": "https://www.aetna.com/cpb/medical/data/400_499/0469.html",
+  "versions": [
+   {
+    "bytes": 628052,
+    "fetched": "2026-12-24",
+    "file": "aetna__tms__87fc55cd7d34.html",
+    "sha256": "87fc55cd7d34f1f4b90075578cd3905efa98dd8bb18e35a374ecdd5216835603"
+   }
+  ]
+ },
+ "aetna__varicose": {
+  "format": "html",
+  "last_checked": "2026-12-24",
+  "payer": "aetna",
+  "topic": "varicose",
+  "url": "https://www.aetna.com/cpb/medical/data/1_99/0050.html",
+  "versions": [
+   {
+    "bytes": 394225,
+    "fetched": "2026-12-24",
+    "file": "aetna__varicose__95130c9fe12d.html",
+    "sha256": "95130c9fe12d1acc05a82f2d9e0df51f38b98379b02095401c7205c43ffe04fe"
+   }
+  ]
+ },
+ "aetna__vns": {
+  "format": "html",
+  "last_checked": "2026-12-24",
+  "payer": "aetna",
+  "topic": "vns",
+  "url": "https://www.aetna.com/cpb/medical/data/100_199/0191.html",
+  "versions": [
+   {
+    "bytes": 380381,
+    "fetched": "2026-12-24",
+    "file": "aetna__vns__75d4b25522f6.html",
+    "sha256": "75d4b25522f647f0c23097f03cc059e016bdf3d2795b250cce99390e5f7eecb9"
+   }
+  ]
+ },
+ "anthem__acupuncture": {
+  "format": "html",
+  "last_checked": "2026-12-24",
+  "payer": "anthem",
+  "topic": "acupuncture",
+  "url": "https://www.anthem.com/medpolicies/abc/active/gl_pw_a050137.html",
+  "versions": [
+   {
+    "bytes": 127013,
+    "fetched": "2026-12-24",
+    "file": "anthem__acupuncture__6061b2d8cf7b.html",
+    "sha256": "6061b2d8cf7bc9338f1b0fe70b190b19693eb5d905971495990f5a21806727f5"
+   }
+  ]
+ },
+ "anthem__bariatric": {
+  "format": "html",
+  "last_checked": "2026-12-24",
+  "payer": "anthem",
+  "topic": "bariatric",
+  "url": "https://www.anthem.com/medpolicies/abc/active/gl_pw_d085821.html",
+  "versions": [
+   {
+    "bytes": 238399,
+    "fetched": "2026-12-24",
+    "file": "anthem__bariatric__e53bd329b727.html",
+    "sha256": "e53bd329b7273a97996c0469b143af37b9af1155dcbe3405778b0cbc102b0d6b"
+   },
+   {
+    "bytes": 238522,
+    "fetched": "2026-12-24",
+    "file": "anthem__bariatric__fb1bebafaba8.html",
+    "sha256": "fb1bebafaba8a1435126b8c71fc1cdbb97472c44f2a89682678670dfcff76f66"
+   }
+  ]
+ },
+ "anthem__blepharoplasty": {
+  "format": "html",
+  "last_checked": "2026-12-24",
+  "payer": "anthem",
+  "topic": "blepharoplasty",
+  "url": "https://www.anthem.com/medpolicies/abc/active/gl_pw_a051144.html",
+  "versions": [
+   {
+    "bytes": 73161,
+    "fetched": "2026-12-24",
+    "file": "anthem__blepharoplasty__f908d006c947.html",
+    "sha256": "f908d006c947a35c4047e6ec8e1a240f9ad9add84a96dbf5dea9d8d1191c4753"
+   }
+  ]
+ },
+ "anthem__breast_reduction": {
+  "format": "html",
+  "last_checked": "2026-12-24",
+  "payer": "anthem",
+  "topic": "breast_reduction",
+  "url": "https://www.anthem.com/medpolicies/abc/active/gl_pw_d073867.html",
+  "versions": [
+   {
+    "bytes": 90007,
+    "fetched": "2026-12-24",
+    "file": "anthem__breast_reduction__ed94123d1031.html",
+    "sha256": "ed94123d10317bcd2bdb6e5787fc363c424c5017fe83ce9e404229576041838b"
+   }
+  ]
+ },
+ "anthem__cochlear": {
+  "format": "html",
+  "last_checked": "2026-12-24",
+  "payer": "anthem",
+  "topic": "cochlear",
+  "url": "https://www.anthem.com/medpolicies/abc/active/gl_pw_d083867.html",
+  "versions": [
+   {
+    "bytes": 171641,
+    "fetched": "2026-12-24",
+    "file": "anthem__cochlear__01a6a8acc938.html",
+    "sha256": "01a6a8acc9381a5614b39098d9b434d3303f5dab2f3cf2ff002fff0a817f0f53"
+   }
+  ]
+ },
+ "anthem__hbo": {
+  "format": "html",
+  "last_checked": "2026-12-24",
+  "payer": "anthem",
+  "topic": "hbo",
+  "url": "https://www.anthem.com/medpolicies/abc/active/gl_pw_d083866.html",
+  "versions": [
+   {
+    "bytes": 116485,
+    "fetched": "2026-12-24",
+    "file": "anthem__hbo__27c9a1156a71.html",
+    "sha256": "27c9a1156a716cdd9184cbd955732388292c111821fba05cd044c5f125e5d82b"
+   }
+  ]
+ },
+ "anthem__npwt": {
+  "format": "html",
+  "last_checked": "2026-12-24",
+  "payer": "anthem",
+  "topic": "npwt",
+  "url": "https://www.anthem.com/medpolicies/abc/active/gl_pw_e001129.html",
+  "versions": [
+   {
+    "bytes": 87337,
+    "fetched": "2026-12-24",
+    "file": "anthem__npwt__89900d7c7833.html",
+    "sha256": "89900d7c7833737add04b07b7ceaef1efc5a751c4c77605da0cb293060c709c1"
+   }
+  ]
+ },
+ "anthem__panniculectomy": {
+  "format": "html",
+  "last_checked": "2026-12-24",
+  "payer": "anthem",
+  "topic": "panniculectomy",
+  "url": "https://www.anthem.com/dam/medpolicies/abcbs/active/guidelines/gl_pw_d091801.html",
+  "versions": [
+   {
+    "bytes": 63961,
+    "fetched": "2026-12-24",
+    "file": "anthem__panniculectomy__311cb8ce0415.html",
+    "sha256": "311cb8ce0415d70c0777db1d85411f8514f321923b2b75074a983f10e05ae678"
+   }
+  ]
+ },
+ "anthem__vns": {
+  "format": "html",
+  "last_checked": "2026-12-24",
+  "payer": "anthem",
+  "topic": "vns",
+  "url": "https://www.anthem.com/medpolicies/abc/active/gl_pw_e002906.html",
+  "versions": [
+   {
+    "bytes": 115526,
+    "fetched": "2026-12-24",
+    "file": "anthem__vns__b6846396491c.html",
+    "sha256": "b6846396491cd61a6e78a700b6c71387d8c4afd099d042b6c7249e9ccb8f03f8"
+   }
+  ]
+ },
+ "cigna__acupuncture": {
+  "format": "pdf",
+  "last_checked": "2026-12-24",
+  "payer": "cigna",
+  "topic": "acupuncture",
+  "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/cpg024_acupuncture.pdf",
+  "versions": [
+   {
+    "bytes": 669615,
+    "fetched": "2026-12-24",
+    "file": "cigna__acupuncture__54ad08a4f01d.pdf",
+    "sha256": "54ad08a4f01dbe89cd49fed73d30a0a8d5a06dc5d03e249eeaa809c5769572ff"
+   }
+  ]
+ },
+ "cigna__bariatric": {
+  "format": "pdf",
+  "last_checked": "2026-12-24",
+  "payer": "cigna",
+  "topic": "bariatric",
+  "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
+  "versions": [
+   {
+    "bytes": 1347632,
+    "fetched": "2026-12-24",
+    "file": "cigna__bariatric__120c728b0adc.pdf",
+    "sha256": "120c728b0adc91403d032799087d9568890893bdddfe6d76f2a20854dece44d6"
+   }
+  ]
+ },
+ "cigna__blepharoplasty": {
+  "format": "pdf",
+  "last_checked": "2026-12-24",
+  "payer": "cigna",
+  "topic": "blepharoplasty",
+  "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0045_coveragepositioncriteria_blepharoplasty.pdf",
+  "versions": [
+   {
+    "bytes": 290707,
+    "fetched": "2026-12-24",
+    "file": "cigna__blepharoplasty__0ccb71bbe729.pdf",
+    "sha256": "0ccb71bbe72977bd178395253d33c034bd96372c8770d00b0937cede574a71c7"
+   }
+  ]
+ },
+ "cigna__bone_growth": {
+  "format": "pdf",
+  "last_checked": "2026-12-24",
+  "payer": "cigna",
+  "topic": "bone_growth",
+  "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0084_coveragepositioncriteria_bone_growth_stimulators.pdf",
+  "versions": [
+   {
+    "bytes": 284870,
+    "fetched": "2026-12-24",
+    "file": "cigna__bone_growth__5e0c13afe336.pdf",
+    "sha256": "5e0c13afe33676663be95687a615312148d795dc75e0f52f1cad4758a912df9b"
+   }
+  ]
+ },
+ "cigna__breast_reduction": {
+  "format": "pdf",
+  "last_checked": "2026-12-24",
+  "payer": "cigna",
+  "topic": "breast_reduction",
+  "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0152_coveragepositioncriteria_reduction_mammoplasty_for_macromastia.pdf",
+  "versions": [
+   {
+    "bytes": 360454,
+    "fetched": "2026-12-24",
+    "file": "cigna__breast_reduction__1623bd10a4e4.pdf",
+    "sha256": "1623bd10a4e47505dfc5d501436ad2a9ae08fcba368e7a1794657cabef946bd1"
+   }
+  ]
+ },
+ "cigna__cochlear": {
+  "format": "pdf",
+  "last_checked": "2026-12-24",
+  "payer": "cigna",
+  "topic": "cochlear",
+  "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0190_coveragepositioncriteria_cochlear_and_auditory_brainstem_implants.pdf",
+  "versions": [
+   {
+    "bytes": 458602,
+    "fetched": "2026-12-24",
+    "file": "cigna__cochlear__6514b27c87da.pdf",
+    "sha256": "6514b27c87da365c3f78b6a999f04c6252f6698ef12148083b4eb705bf813acb"
+   }
+  ]
+ },
+ "cigna__hbo": {
+  "format": "pdf",
+  "last_checked": "2026-12-24",
+  "payer": "cigna",
+  "topic": "hbo",
+  "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0053_coveragepositioncriteria_hyperbaric_oxygen.pdf",
+  "versions": [
+   {
+    "bytes": 531353,
+    "fetched": "2026-12-24",
+    "file": "cigna__hbo__e21b545e7148.pdf",
+    "sha256": "e21b545e71489add47e014fab5098018c082faff33838334340a374c6c4a4295"
+   }
+  ]
+ },
+ "cigna__npwt": {
+  "format": "pdf",
+  "last_checked": "2026-12-24",
+  "payer": "cigna",
+  "topic": "npwt",
+  "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0064_coveragepositioncriteria_negative_pressure_vac.pdf",
+  "versions": [
+   {
+    "bytes": 383233,
+    "fetched": "2026-12-24",
+    "file": "cigna__npwt__509161676c72.pdf",
+    "sha256": "509161676c72ac7bf45585845b2cc9707639fbda144d9d2cd370633e18cf0775"
+   }
+  ]
+ },
+ "cigna__panniculectomy": {
+  "format": "pdf",
+  "last_checked": "2026-12-24",
+  "payer": "cigna",
+  "topic": "panniculectomy",
+  "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0027_coveragepositioncriteria_abdominoplasty_and_panniculectomy.pdf",
+  "versions": [
+   {
+    "bytes": 244087,
+    "fetched": "2026-12-24",
+    "file": "cigna__panniculectomy__84496abb62ed.pdf",
+    "sha256": "84496abb62ed4b765cf94d310aad3987985c244d2a2ecb9e5954a04cd3d77cd7"
+   }
+  ]
+ },
+ "cigna__tms": {
+  "format": "pdf",
+  "last_checked": "2026-12-24",
+  "payer": "cigna",
+  "topic": "tms",
+  "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/en_mm_0383_coveragepositioncriteria_transcranial_magnetic_stimulation.pdf",
+  "versions": [
+   {
+    "bytes": 712799,
+    "fetched": "2026-12-24",
+    "file": "cigna__tms__81aa54c2c566.pdf",
+    "sha256": "81aa54c2c56687852fd773e78d17d13d7338b1030e8328c2e12ec5bc29e877fa"
+   }
+  ]
+ },
+ "cigna__vns": {
+  "format": "pdf",
+  "last_checked": "2026-12-24",
+  "payer": "cigna",
+  "topic": "vns",
+  "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0350_coveragepositioncriteria_vagus_nerve_stimulation.pdf",
+  "versions": [
+   {
+    "bytes": 449168,
+    "fetched": "2026-12-24",
+    "file": "cigna__vns__1b3bdfc415a0.pdf",
+    "sha256": "1b3bdfc415a0032a05a68634aa1dbdfa4a55a62ffd5631b1cb0dbc38630a1fcb"
+   }
+  ]
+ },
+ "cms__article": {
+  "format": "zip",
+  "last_checked": "2026-12-24",
+  "payer": "cms",
+  "topic": "article",
+  "url": "https://downloads.cms.gov/medicare-coverage-database/downloads/exports/current_article.zip",
+  "versions": [
+   {
+    "bytes": 41508835,
+    "fetched": "2026-12-24",
+    "file": "cms__article__5a5cc176da1c.zip",
+    "sha256": "5a5cc176da1c83f469a6414673625a7ece7cb88e809b9ba6134049eb0e6931b9"
+   }
+  ]
+ },
+ "cms__lcd": {
+  "format": "zip",
+  "last_checked": "2026-12-24",
+  "payer": "cms",
+  "topic": "lcd",
+  "url": "https://downloads.cms.gov/medicare-coverage-database/downloads/exports/current_lcd.zip",
+  "versions": [
+   {
+    "bytes": 33356747,
+    "fetched": "2026-12-24",
+    "file": "cms__lcd__bf53636b5cdb.zip",
+    "sha256": "bf53636b5cdba45536141b138da516f38902de810a4fbbffa446e72baf16d5d8"
+   }
+  ]
+ },
+ "cms__ncd": {
+  "format": "zip",
+  "last_checked": "2026-12-24",
+  "payer": "cms",
+  "topic": "ncd",
+  "url": "https://downloads.cms.gov/medicare-coverage-database/downloads/exports/ncd.zip",
+  "versions": [
+   {
+    "bytes": 1283231,
+    "fetched": "2026-12-24",
+    "file": "cms__ncd__4eaed2fc8395.zip",
+    "sha256": "4eaed2fc83959077d2e55aab058eee6e551257f138db216d7625d7241748c7d8"
+   }
+  ]
+ },
+ "history__cochlear__245v2": {
+  "format": "html",
+  "last_checked": "2026-12-24",
+  "payer": "history",
+  "topic": "cochlear",
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=245&ncdver=2",
+  "versions": [
+   {
+    "bytes": 134939,
+    "fetched": "2026-12-24",
+    "file": "history__cochlear__245v2__df9760ab5d43.html",
+    "sha256": "df9760ab5d43f2ce8eb0cfb0da24dc7a91b316397c5ec248a78dbca2bfa7e377"
+   }
+  ]
+ },
+ "uhc__acupuncture": {
+  "format": "pdf",
+  "last_checked": "2026-12-24",
+  "payer": "uhc",
+  "topic": "acupuncture",
+  "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Acupuncture-Policy.pdf",
+  "versions": [
+   {
+    "bytes": 202201,
+    "fetched": "2026-12-24",
+    "file": "uhc__acupuncture__b94360438763.pdf",
+    "sha256": "b94360438763a3ade92e7bc7a79a93b79d1a5af8d6cccd3c6c60e08d04f0f870"
+   }
+  ]
+ },
+ "uhc__bariatric": {
+  "format": "pdf",
+  "last_checked": "2026-12-24",
+  "payer": "uhc",
+  "topic": "bariatric",
+  "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+  "versions": [
+   {
+    "bytes": 1031252,
+    "fetched": "2026-12-24",
+    "file": "uhc__bariatric__896f8a1c14bb.pdf",
+    "sha256": "896f8a1c14bba1f06b37673aff90a595e8de45ae75f596992c2609e231c1816e"
+   }
+  ]
+ },
+ "uhc__bone_growth": {
+  "format": "pdf",
+  "last_checked": "2026-12-24",
+  "payer": "uhc",
+  "topic": "bone_growth",
+  "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/electrical-ultrasound-bone-growth-stimulators.pdf",
+  "versions": [
+   {
+    "bytes": 352474,
+    "fetched": "2026-12-24",
+    "file": "uhc__bone_growth__2e683c90ef10.pdf",
+    "sha256": "2e683c90ef10763f9f4db47a708b8c1e4db5cf92b003f7391e07dd25033b23f5"
+   }
+  ]
+ },
+ "uhc__breast_reduction": {
+  "format": "pdf",
+  "last_checked": "2026-12-24",
+  "payer": "uhc",
+  "topic": "breast_reduction",
+  "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/breast-reduction-surgery.pdf",
+  "versions": [
+   {
+    "bytes": 296829,
+    "fetched": "2026-12-24",
+    "file": "uhc__breast_reduction__0e6a4039cbb7.pdf",
+    "sha256": "0e6a4039cbb752af9979227f7d5577e1103686a3e546305ad083282e4e72027c"
+   }
+  ]
+ },
+ "uhc__cochlear": {
+  "format": "pdf",
+  "last_checked": "2026-12-24",
+  "payer": "uhc",
+  "topic": "cochlear",
+  "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/cochlear-implants.pdf",
+  "versions": [
+   {
+    "bytes": 300543,
+    "fetched": "2026-12-24",
+    "file": "uhc__cochlear__8b8efe16c9c5.pdf",
+    "sha256": "8b8efe16c9c5913bc71f529fcaf443bf455ca0b3f48a37a9b0cac5dfac557ff2"
+   }
+  ]
+ },
+ "uhc__hbo": {
+  "format": "pdf",
+  "last_checked": "2026-12-24",
+  "payer": "uhc",
+  "topic": "hbo",
+  "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/hyperbaric-topical-oxygen-therapy.pdf",
+  "versions": [
+   {
+    "bytes": 523045,
+    "fetched": "2026-12-24",
+    "file": "uhc__hbo__4842e83070c0.pdf",
+    "sha256": "4842e83070c0874eb20a571d3e4920ce05949f317aaad1b1cf0d4b48a4be8bdf"
+   }
+  ]
+ },
+ "uhc__npwt": {
+  "format": "pdf",
+  "last_checked": "2026-12-24",
+  "payer": "uhc",
+  "topic": "npwt",
+  "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/negative-pressure-wound-therapy.pdf",
+  "versions": [
+   {
+    "bytes": 537411,
+    "fetched": "2026-12-24",
+    "file": "uhc__npwt__a979e3e08bc3.pdf",
+    "sha256": "a979e3e08bc38f8b545aa0ed133fab0240ada5aa2ad018fa8e90bc2896ee3397"
+   }
+  ]
+ },
+ "uhc__panniculectomy": {
+  "format": "pdf",
+  "last_checked": "2026-12-24",
+  "payer": "uhc",
+  "topic": "panniculectomy",
+  "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/panniculectomy-body-contouring-procedures.pdf",
+  "versions": [
+   {
+    "bytes": 359579,
+    "fetched": "2026-12-24",
+    "file": "uhc__panniculectomy__800230bda920.pdf",
+    "sha256": "800230bda92029ebae39bb237a93e9ac40fb5f21a53191bd7e8d19259d719222"
+   }
+  ]
+ },
+ "uhc__tms": {
+  "format": "pdf",
+  "last_checked": "2026-12-24",
+  "payer": "uhc",
+  "topic": "tms",
+  "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/transcranial-magnetic-stimulation.pdf",
+  "versions": [
+   {
+    "bytes": 500640,
+    "fetched": "2026-12-24",
+    "file": "uhc__tms__06f5262b396f.pdf",
+    "sha256": "06f5262b396fada4464a365f5c0b5e285bef6afc0a6a67c8dc22e72ae82e4d4c"
+   }
+  ]
+ },
+ "uhc__varicose": {
+  "format": "pdf",
+  "last_checked": "2026-12-24",
+  "payer": "uhc",
+  "topic": "varicose",
+  "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/surgical-ablative-procedures-venous-insufficiency-varicose-veins.pdf",
+  "versions": [
+   {
+    "bytes": 539834,
+    "fetched": "2026-12-24",
+    "file": "uhc__varicose__88b19c3b96a3.pdf",
+    "sha256": "88b19c3b96a3350bcd10a288a1250f59594525dd7b03fa64c7324957d6ea3ef4"
+   }
+  ]
+ },
+ "uhc__vns": {
+  "format": "pdf",
+  "last_checked": "2026-12-24",
+  "payer": "uhc",
+  "topic": "vns",
+  "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/vagus-nerve-stimulation.pdf",
+  "versions": [
+   {
+    "bytes": 495264,
+    "fetched": "2026-12-24",
+    "file": "uhc__vns__fac0822eb89a.pdf",
+    "sha256": "fac0822eb89a624257467b791d45a87393b4c20a15b3d305c9bbc4a58d7b32df"
+   }
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Payer policy benchmark by state</title>
+<style>
+:root{--ink:#14262b;--mute:#5a6b70;--line:#d9e0e0;--pine:#12403c;--loose:#c4570c;--strict:#2563a8;--bg:#f4f6f5}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 "Segoe UI",Calibri,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:var(--pine);color:#fff;padding:22px 32px}h1{font:600 25px Cambria,Georgia,serif;margin:0 0 4px}header p{margin:0;color:#cfe0dc}
+main{max-width:1320px;margin:0 auto;padding:20px 32px 60px}.bar{display:flex;gap:18px;flex-wrap:wrap;margin:0 0 18px;align-items:end}
+label{font-size:13px;color:var(--mute);display:grid;gap:4px}select{font:inherit;padding:7px 10px;border:1px solid #aebcbb;border-radius:4px;background:#fff;min-width:210px}
+.grid{display:grid;grid-template-columns:430px 1fr;gap:20px}.card{background:#fff;border:1px solid var(--line);border-radius:6px;padding:18px 20px;margin-bottom:20px}
+h2{font:600 18px Cambria,Georgia,serif;margin:0 0 4px}.sub{color:var(--mute);font-size:13px;margin:0 0 14px}
+#map{display:grid;grid-template-columns:repeat(11,1fr);gap:3px}#map button{aspect-ratio:1;border:0;border-radius:3px;font:600 11px Calibri,Arial;cursor:pointer;padding:0}
+#map button[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:1px}.key{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:12px}.key i{display:inline-block;width:13px;height:13px;border-radius:2px;margin-right:5px;vertical-align:-2px}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:13px;color:var(--mute);font-weight:600}
+td button{all:unset;cursor:pointer;font-weight:600;border-bottom:1px dotted var(--mute)}td button:focus-visible{outline:2px solid var(--strict)}.tag{display:block;font-size:12px;font-weight:400}.looser{color:var(--loose)}.stricter{color:var(--strict)}.none{color:var(--mute)}
+tr.base td{background:#eef4f2}.find{border-top:1px solid var(--line);padding:12px 0}.find:first-child{border:0}.find b{display:block}.meta{font-size:13px;color:var(--mute)}
+blockquote{margin:8px 0;padding:10px 12px;background:#f1f5f4;border-radius:4px;font-size:14px}a{color:#0b5c8a}
+.hbar{display:grid;grid-template-columns:210px 1fr 40px;gap:10px;align-items:center;margin:5px 0;font-size:14px}.hbar i{display:block;height:13px;background:var(--pine);border-radius:0 3px 3px 0}.hbar button{all:unset;cursor:pointer}
+dialog{border:0;border-radius:8px;max-width:680px;padding:24px 28px;box-shadow:0 12px 50px #0005}dialog::backdrop{background:#0006}dialog button{font:inherit;padding:6px 14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}@media(max-width:980px){.grid,.two{grid-template-columns:1fr}main{padding:16px}.card{overflow-x:auto}}
+</style></head><body>
+<header><h1>Payer policy benchmark by state</h1><p id="lead"></p></header>
+<main>
+<div class="bar"><label>Service<select id="topic"></select></label><label>State<select id="state"></select></label><label>Map shows Medicare's<select id="param"></select></label></div>
+<div class="grid"><section class="card"><h2 id="mapt"></h2><p class="sub">Select a state to compare payers against the Medicare rule in force there.</p><div id="map"></div><div class="key" id="key"></div></section>
+<section class="card"><h2 id="cmpt"></h2><p class="sub">Select any value to read the source text. A dash means the policy does not state it.</p><div id="cmp"></div></section></div>
+<section class="card"><h2>Differences worth a review</h2><p class="sub">Ranked by size of the gap, confidence and number of states. These are leads, not proof of overpayment.</p>
+<div class="bar"><label>Show<select id="dir"><option value="">All</option><option value="looser">Payer looser than Medicare</option><option value="stricter">Payer stricter than Medicare</option><option value="regional">Medicare differs by region</option><option value="different">Other differences</option></select></label><label>Scope<select id="scope"><option value="">All services and states</option><option value="t">This service</option><option value="s">This state</option></select></label></div><div id="finds"></div></section>
+<div class="two"><section class="card"><h2>How far apart the sources are</h2><p class="sub">0 means every source agrees. Select a service to open it.</p><div id="scores"></div></section>
+<section class="card"><h2>What changed</h2><p class="sub">Current policy compared with the version it replaced.</p><div id="chg"></div></section></div>
+<section class="card"><h2>Extraction accuracy</h2><p class="sub" id="accs"></p><div id="acc"></div></section>
+</main><dialog id="dlg"><div id="dl"></div><p><button onclick="dlg.close()">Close</button></p></dialog>
+<script>
+const D=/*DATA*/null;
+const $=i=>document.getElementById(i),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const POS={AK:[0,0],ME:[0,10],VT:[1,9],NH:[1,10],WA:[2,0],ID:[2,1],MT:[2,2],ND:[2,3],MN:[2,4],IL:[2,5],WI:[2,6],MI:[2,7],NY:[2,8],RI:[2,9],MA:[2,10],OR:[3,0],NV:[3,1],WY:[3,2],SD:[3,3],IA:[3,4],IN:[3,5],OH:[3,6],PA:[3,7],NJ:[3,8],CT:[3,9],CA:[4,0],UT:[4,1],CO:[4,2],NE:[4,3],MO:[4,4],KY:[4,5],WV:[4,6],VA:[4,7],MD:[4,8],DE:[4,9],AZ:[5,1],NM:[5,2],KS:[5,3],AR:[5,4],TN:[5,5],NC:[5,6],SC:[5,7],DC:[5,8],OK:[6,3],LA:[6,4],MS:[6,5],AL:[6,6],GA:[6,7],HI:[7,0],TX:[7,3],FL:[7,8]};
+const RAMP=["#a9d3c6","#4d9a88","#12403c"],MON={4:"1 month",13:"3 months",17:"4 months",26:"6 months",39:"9 months",52:"12 months",78:"18 months"};
+const fmt=(v,u)=>typeof v!=="number"?v:u==="weeks"&&MON[v]?MON[v]:`${v} ${v===1&&u.endsWith("s")?u.slice(0,-1):u}`;
+const fact=(r,f)=>r.facts.find(x=>x.field===f);
+const recs=t=>D.records.filter(r=>r.topic===t);
+function base(t,f,s){let n=null;for(const r of recs(t))if(r.payer==="cms"&&r.states.includes(s)){const x=fact(r,f);if(x&&r.id[0]==="L")return[r,x];if(x)n=[r,x]}return n}
+let EV=[];const ev=(r,x)=>EV.push([r,x])-1;
+function show(i){const[r,x]=EV[i];$("dl").innerHTML=`<h2>${esc(r.name)}: ${esc(x.label||x.field)}</h2><p>${esc(fmt(x.value,x.unit))}</p><blockquote>${esc(x.quote)}</blockquote><p class="meta">${esc(r.id)}, effective ${esc(r.effective_date||"date not stated")}. ${esc(x.section)}${x.page?", page "+x.page:""}. Confidence ${x.confidence}.</p><p><a href="${esc(r.url)}" target="_blank" rel="noopener">Open the source document</a></p>`;$("dlg").showModal()}
+function draw(){EV=[];const t=$("topic").value,s=$("state").value,ps=D.parameters[t],p=$("param").value;
+ const vals=[...new Set(D.states.map(x=>base(t,p,x)?.[1].value).filter(v=>v!==undefined))].sort((a,b)=>a-b);
+ $("mapt").textContent=`${D.topics[t]}: ${ps[p].label.toLowerCase()}`;
+ $("map").innerHTML=D.states.map(x=>{const b=base(t,p,x),i=b?vals.indexOf(b[1].value):-1,c=i<0?"#e3e8e7":RAMP[vals.length===1?1:Math.min(2,i*(vals.length===2?2:1))];
+  return`<button style="grid-row:${POS[x][0]+1};grid-column:${POS[x][1]+1};background:${c};color:${i<0||c===RAMP[0]?"#14262b":"#fff"}" aria-pressed="${x===s}" title="${x}: ${b?esc(fmt(b[1].value,ps[p].unit)):"not stated"}" onclick="pick('${x}')">${x}</button>`}).join("");
+ $("key").innerHTML=vals.map((v,i)=>`<span><i style="background:${RAMP[vals.length===1?1:Math.min(2,i*(vals.length===2?2:1))]}"></i>${esc(fmt(v,ps[p].unit))}</span>`).join("")+`<span><i style="background:#e3e8e7"></i>No value in the Medicare policy</span>`;
+ $("cmpt").textContent=`${D.topics[t]} in ${s}`;
+ const cell=(r,x,f)=>{if(!x)return`<td class="none">–</td>`;const b=base(t,f,s);let tag="";
+  if(r.payer!=="cms"&&b&&!ps[f].flag){const v=x.value,w=b[1].value;tag=v===w?"same as Medicare":typeof v!=="number"?"differs from Medicare":((v>w)===(ps[f].stricter==="high"))?"stricter":"looser"}
+  return`<td><button onclick="show(${ev(r,x)})">${esc(fmt(x.value,x.unit))}</button><span class="tag ${tag}">${tag}</span></td>`};
+ const F=Object.keys(ps);let h=`<table><tr><th>Source</th><th>Coverage</th>${F.map(f=>`<th>${esc(ps[f].label)}</th>`).join("")}</tr>`;
+ const cm=recs(t).filter(r=>r.payer==="cms"&&r.states.includes(s)),ids=[...new Set(cm.map(r=>r.id))].join(", ");
+ h+=`<tr class="base"><td>Medicare<span class="tag none">${esc(ids||"no policy found")}</span></td>`+(cm[0]?cell(cm[0],fact(cm[0],"decision"),""):`<td class="none">–</td>`)+F.map(f=>{const b=base(t,f,s);return b?cell(b[0],b[1],f):`<td class="none">–</td>`}).join("")+"</tr>";
+ for(const k in D.payers){const r=recs(t).find(r=>r.payer===k);if(!r){h+=`<tr><td>${esc(D.payers[k])}</td><td class="none" colspan="${F.length+1}">No public policy located for this service</td></tr>`;continue}
+  if(!r.states.includes(s)){h+=`<tr><td>${esc(r.name)}</td><td class="none" colspan="${F.length+1}">Does not operate this plan in ${s}</td></tr>`;continue}
+  const q=fact(r,"external_criteria");h+=`<tr><td><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)}</a><span class="tag none">${esc(r.id||"")}, ${esc(r.effective_date||"undated")}</span></td>`+cell(r,fact(r,"decision"),"")+F.map(f=>cell(r,fact(r,f),f)).join("")+"</tr>";
+  if(r.scope_note||q)h+=`<tr><td></td><td class="none" colspan="${F.length+1}">${esc(r.scope_note||"Points to licensed InterQual criteria, so the thresholds are not public.")}</td></tr>`}
+ $("cmp").innerHTML=h+"</table>";
+ const dir=$("dir").value,sc=$("scope").value,fs=D.findings.filter(f=>(!dir||f.direction===dir)&&(sc!=="t"||f.topic===t)&&(sc!=="s"||f.states.includes(s)));
+ const src=c=>`<blockquote><b>${esc(c.source)}</b>${esc(c.quote)}<br><span class="meta">${esc(c.id)}, ${esc(c.section)}${c.page?", page "+c.page:""}. Confidence ${c.confidence}. <a href="${esc(c.url)}" target="_blank" rel="noopener">Source</a></span></blockquote>`;
+ $("finds").innerHTML=fs.map(f=>`<div class="find"><b>${esc(f.headline)}</b><span class="meta"><span class="${f.direction}">${{looser:"Looser than Medicare",stricter:"Stricter than Medicare",regional:"Medicare differs by region",different:"Sources differ"}[f.direction]}</span>. ${f.states.length===51?"All states and DC":f.states.length>14?f.states.length+" states":f.states.join(", ")}. Priority ${f.priority}.</span><div>${esc(f.check)}</div><details><summary class="meta">Read both sources</summary>${src(f.a)}${src(f.b)}</details></div>`).join("")||`<p class="none">No differences for this selection.</p>`}
+function pick(s){$("state").value=s;draw()}
+function setTopic(t){$("topic").value=t;const ps=D.parameters[t],best=Object.keys(ps).filter(f=>!ps[f].flag).sort((a,b)=>n(b)-n(a));function n(f){return new Set(D.states.map(s=>base(t,f,s)?.[1].value).filter(v=>v!==undefined)).size}
+ $("param").innerHTML=best.map(f=>`<option value="${f}">${esc(ps[f].label)}</option>`).join("");draw()}
+$("lead").textContent=`${new Set(D.records.map(r=>r.url)).size} public policies, ${Object.keys(D.topics).length} services, ${Object.keys(D.payers).length} payers and Medicare, across 50 states and DC`;
+$("topic").innerHTML=Object.entries(D.topics).map(([k,v])=>`<option value="${k}">${esc(v)}</option>`).join("");$("state").innerHTML=D.states.map(s=>`<option>${s}</option>`).join("");
+$("scores").innerHTML=Object.entries(D.scores).sort((a,b)=>b[1].score-a[1].score).map(([t,s])=>`<div class="hbar"><button onclick="setTopic('${t}');scrollTo(0,0)">${esc(D.topics[t])}</button><i style="width:${Math.max(s.score,.5)}%"></i><span>${s.score}</span></div>`).join("");
+$("chg").innerHTML=D.changes.map(c=>`<b>${esc(D.topics[c.topic])}, ${esc(c.id)}</b><p class="meta">Version ${esc(c.old_version)} to current, effective ${esc(c.new_effective)}</p>`+c.facts.map(f=>`<p>${esc(f.label)}: <b>${esc(fmt(f.old,f.unit))}</b> became <b>${esc(fmt(f.new,f.unit))}</b></p><blockquote>${esc(f.old_quote)}</blockquote><blockquote>${esc(f.new_quote)}</blockquote>`).join("")+`<p class="meta"><a href="${esc(c.old_url)}">Earlier version</a> · <a href="${esc(c.new_url)}">Current version</a></p>`).join("");
+const A=D.accuracy;$("accs").textContent=`Measured on ${A.policies} labelled policies; ${A.reviewed} of ${A.policies} label sets signed off by a named reviewer. Rules were tuned on these same policies, so expect lower scores on new ones.`;
+$("acc").innerHTML=`<table><tr><th>Field</th><th>Precision</th><th>Recall</th><th>First pass precision</th><th>First pass recall</th><th>Labelled values</th></tr>${[...Object.entries(A.groups),["Overall",A.overall]].map(([k,g])=>{const f=A.first_pass[k];return`<tr><td>${k}</td><td>${(g.precision*100).toFixed(1)}%</td><td>${(g.recall*100).toFixed(1)}%</td><td>${f?(f.precision*100).toFixed(1)+"%":"–"}</td><td>${f?(f.recall*100).toFixed(1)+"%":"–"}</td><td>${g.tp+g.fn}</td></tr>`}).join("")}</table>`;
+["state","param","dir","scope"].forEach(i=>$(i).onchange=draw);$("topic").onchange=e=>setTopic(e.target.value);$("state").value="CA";setTopic("varicose");
+</script></body></html>

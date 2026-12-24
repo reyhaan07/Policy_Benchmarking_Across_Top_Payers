@@ -1,0 +1,27 @@
+# Reference labels for measuring extraction accuracy. See gold/README.md for method and reviewer sign-off.
+# Durations are in the unit of config/parameters.yaml (3 months = 13 weeks, 6 = 26, 9 = 39, 12 = 52, 18 = 78).
+# null = the policy text does not state the criterion; extracting anything there counts as a false positive.
+aetna__bariatric:        {reviewer: "", effective_date: 07/21/2026, policy_number: "0157", decision: Covered with criteria, params: {bmi_alone: 40, bmi_comorbid: 35}}
+anthem__bariatric:       {reviewer: "", effective_date: 10/01/2026, policy_number: CG-SURG-83, decision: Covered with criteria, params: {bmi_alone: 40, bmi_comorbid: 35}}
+cigna__bariatric:        {reviewer: "", effective_date: 7/15/2026, policy_number: "0051", decision: Covered with criteria, params: {bmi_alone: 35, bmi_comorbid: 30}}
+uhc__bariatric:          {reviewer: "", effective_date: "December 1, 2026", policy_number: 2026T0362SS, decision: Covered with criteria, params: {bmi_alone: 40, bmi_comorbid: 35}}
+aetna__cochlear:         {reviewer: "", effective_date: 08/18/2026, policy_number: "0013", decision: Covered with criteria, params: {pta_db: 60, sentence_score: 60, aid_trial: 4}}
+cigna__cochlear:         {reviewer: "", effective_date: 11/15/2026, policy_number: "0190", decision: Covered with criteria, params: {pta_db: 70, sentence_score: 60, aid_trial: 13}, codes: [69930, L8614, L8699]}
+uhc__cochlear:           {reviewer: "", effective_date: "June 1, 2026", policy_number: 2026T0070II, decision: Covered with criteria, params: {pta_db: null, sentence_score: null, aid_trial: null}, codes: [69930, L8614, L8615, L8616, L8617, L8618, L8619, L8627, L8628, V5273]}
+cigna__breast_reduction: {reviewer: "", effective_date: 11/15/2026, policy_number: "0152", decision: Covered with criteria, params: {conservative_care: null, schnur: "Yes"}, codes: [19316, 19318, 15771, 15772, 15777, 15839, 19325, 19355, 15877]}
+aetna__breast_reduction: {reviewer: "", effective_date: 10/26/2026, policy_number: "0017", decision: Covered with criteria, params: {conservative_care: 13}}
+anthem__panniculectomy:  {reviewer: "", effective_date: 04/15/2026, policy_number: CG-SURG-99, decision: Covered with criteria, params: {rash_treatment: 13, stable_weight: 13, after_bariatric: 78}}
+cigna__panniculectomy:   {reviewer: "", effective_date: 6/15/2026, policy_number: "0027", decision: Covered with criteria, params: {rash_treatment: 13, stable_weight: 26, after_bariatric: 78}, codes: [15830, 15847, 15877, 17999, 22999]}
+aetna__panniculectomy:   {reviewer: "", effective_date: 08/18/2026, policy_number: "0211", decision: Covered with criteria, params: {rash_treatment: 13, stable_weight: 13, after_bariatric: null}}  # Aetna counts 12 months from weight plateau, not from surgery
+cigna__blepharoplasty:   {reviewer: "", effective_date: 6/15/2026, policy_number: "0045", decision: Covered with criteria, params: {mrd_mm: 2, field_degrees: 20}}
+anthem__blepharoplasty:  {reviewer: "", effective_date: 01/06/2026, policy_number: CG-SURG-03, decision: Covered with criteria, params: {mrd_mm: 2, field_degrees: null}}
+aetna__varicose:         {reviewer: "", effective_date: 08/03/2026, policy_number: "0050", decision: Covered with criteria, params: {conservative_care: 13, reflux_ms: 500}}
+cigna__tms:              {reviewer: "", effective_date: 3/15/2026, policy_number: EN0383, decision: Covered with criteria, params: {age_min: 15, failed_drugs: 2}}
+uhc__bone_growth:        {reviewer: "", effective_date: "December 1, 2026", policy_number: 2026T0561Y, decision: Covered with criteria, params: {failed_fusion: 26, fracture_gap: 1}, codes: [20974, 20975, 20979, E0747, E0748, E0749, E0760]}
+uhc__vns:                {reviewer: "", effective_date: "January 1, 2026", policy_number: 2026T0101NN, decision: Covered with criteria, params: {depression: Not covered, failed_drugs: 2}, codes: [61885, 61886, 64553, 64568, 64570, A4541, E0733, E0735, E0770, E1399, L8679, L8680, L8682, L8683, L8685, L8686, L8687, L8688]}
+anthem__acupuncture:     {reviewer: "", effective_date: 04/15/2026, policy_number: CG-ANC-03, decision: Covered with criteria, params: {annual_cap: null, pain_duration: 12}, codes: [97810, 97811, 97813, 97814]}
+cigna__acupuncture:      {reviewer: "", effective_date: 4/15/2026, policy_number: CPG 024, decision: Covered with criteria, params: {annual_cap: null, pain_duration: null}}
+cms__acupuncture__373:   {reviewer: "", effective_date: 2020-01-21, policy_number: NCD 30.3.3, decision: Covered with criteria, params: {annual_cap: 20, pain_duration: 12}}
+cms__varicose__34209:    {reviewer: "", effective_date: 2026-05-14, policy_number: L34209, decision: Covered with criteria, params: {conservative_care: 13, reflux_ms: null}}
+cms__varicose__33575:    {reviewer: "", effective_date: 2026-04-01, policy_number: L33575, decision: Covered with criteria, params: {conservative_care: 6, reflux_ms: null}}
+cms__blepharoplasty__34528: {reviewer: "", effective_date: 2026-01-01, policy_number: L34528, decision: Covered with criteria, params: {mrd_mm: 2.5, field_degrees: null}}

@@ -1,0 +1,62 @@
+# Comparable criteria per topic. `find` captures the number in group v and, for durations, its unit in u.
+# stricter: which direction makes the rule harder to meet. Durations are normalised to the unit given here.
+bariatric:
+  bmi_alone: {label: Minimum BMI without a comorbidity, unit: kg/m2, stricter: high,
+    find: '(?:BMI|body[- ]mass index)[^.;]{0,70}?(?P<v>\d\d)(?![\d.]*\s?[–-]\s?\d)(?:(?!\bBMI\b|body[- ]mass).){0,170}', exclude: 'co-?morbid|less than \d\d|exceeding|< ?\d\d|known to|exacerbate|recognized|dependent|at the time|defined as|Class I|is required'}
+  bmi_comorbid: {label: Minimum BMI with a comorbidity, unit: kg/m2, stricter: high,
+    find: '(?:(?<!\()(?<!\(or )BMI|body[- ]mass index)[^;]{0,70}?(?P<v>\d\d)(?!\.\d kg)(?:(?!(?<!\()(?<!\(or )\bBMI\b|(?<!\()body[- ]mass|;|, or ).){0,330}?(?:co-?morbid|clinically significant)', exclude: '^BMI = |known to|recognized'}
+blepharoplasty:
+  mrd_mm: {label: Margin reflex distance at or below, unit: mm, stricter: low,
+    find: '(?:MRD1?|margin reflex (?:distance|difference))[^;]{0,220}?(?P<v>\d(?:\.\d)?) ?mm'}
+  field_degrees: {label: Upper visual field loss or gain needed, unit: degrees, stricter: high,
+    find: '(?:(?:loss|increase|improve\w*|impairment)[^.;]{0,60}?(?P<v>\d\d)[ -]?(?:°|degrees?)|(?P<v2>\d\d)(?: to \d\d)?[ -]?(?:°|degrees?)[^.;]{0,40}?loss)'}
+breast_reduction:
+  conservative_care: {label: Conservative care before surgery, unit: weeks, stricter: high,
+    find: '(?:(?P<v>\w+)[ -](?P<u>month|week)s?(?: trial)? of (?:adequate |a )?(?:therapeutic|conservative)|conservative (?:management|treatment|measures|therapy),? for at least (?P<v2>\w+) (?P<u2>month|week))'}
+  schnur: {label: Tissue removal judged on the Schnur scale, flag: 'Schnur'}
+panniculectomy:
+  rash_treatment: {label: Failed skin treatment before surgery, unit: weeks, stricter: high,
+    find: '(?:intertrig|rash|dermatitis)(?:(?!stable).){0,420}?(?P<v>\w+)(?: \(\d\))? (?P<u>month|week)s?'}
+  stable_weight: {label: Stable weight before surgery, unit: weeks, stricter: high,
+    find: '(?:stable weight|weights? (?:have been|has been|loss which has been) stable)[^.;]{0,40}? (?P<v>\w+)(?: to \d)?(?: \(\d\))? (?P<u>month|week)s?'}
+  after_bariatric: {label: Wait after bariatric surgery, unit: weeks, stricter: high,
+    find: '(?:(?P<v>\d+)(?: \(\d+\))? (?P<u>month)s (?:post-operative|after bariatric|have elapsed since surgery)|at least (?P<v2>\d+) (?P<u2>month)s after bariatric)'}
+varicose:
+  conservative_care: {label: Conservative care before treatment, unit: weeks, stricter: high,
+    find: '(?P<v>\w+)[ -](?P<u>month|week)s?(?: \(\d\))?(?: \w+)?(?: trial)? of (?:conservative|a conservative|compress)'}
+  reflux_ms: {label: Reflux duration, unit: ms, stricter: high, find: '(?:reflux|flow)[^.;]{0,60}?(?P<v>\d{3}) ?(?:milliseconds|msec|ms)\b'}
+tms:
+  age_min: {label: Minimum age, unit: years, stricter: high,
+    find: '(?:age (?P<v>\d\d) years (?:of age )?(?:or|and) older|(?P<v2>\d\d) years (?:of age )?(?:or|and) older)'}
+  failed_drugs: {label: "Failed antidepressant trials, as worded", unit: trials, stricter: high,
+    find: '(?:(?P<v>one|two|three|four|\d)(?: \(\d\))?(?: or more)?(?: \w+)? (?:trials? of|antidepressants?|psychopharmacologic(?:al)? (?:medications?|agents?))|failure of (?P<v2>\w+)(?: or more)? (?:trials|psychopharm))'}
+cochlear:
+  pta_db: {label: Hearing loss threshold for adults, unit: dB, stricter: high,
+    find: '(?:pure-tone average|hearing loss|PTA)[^.;]{0,110}?(?:greater than or equal to|≥) ?(?P<v>\d\d) (?:dB|decibels)'}
+  sentence_score: {label: Best-aided sentence score at or below, unit: percent, stricter: low,
+    find: '(?:(?:less than or equal to|≤) ?(?P<v>\d\d)% (?:correct )?(?:in the best-aided|on open-set))'}
+  aid_trial: {label: Hearing aid trial, unit: weeks, stricter: high,
+    find: '(?:hearing aid trial of at least (?P<v>\d+) (?P<u>day|week|month)s|(?P<v2>\w+)[ -](?P<u2>month|week|day)s? hearing aid trial)'}
+hbo:
+  prior_care: {label: Standard wound care before therapy, unit: days, stricter: high,
+    find: '(?:(?:at least|to) (?P<v>\d\d)[ –-]*(?P<u>day)s?(?:\)|)? of (?:treatment with standard|appropriate conservative|standard)|unresponsive to at least (?P<v2>\w+)(?: \(\d\))? (?P<u2>month|day|week)s?)'}
+  wagner: {label: Lowest Wagner grade for diabetic wounds, unit: grade, stricter: high, find: 'Wagner (?:grade |classification )?(?:of )?(?:grade )?(?P<v>III|II|IV|\d)'}
+vns:
+  depression: {label: Treatment-resistant depression, unit: '', choices: [
+    {value: Covered in a study only, find: '(?:treatment[- ]resistant depression|TRD)[^.]{0,60}?through Coverage with Evidence'},
+    {value: Not covered, find: '(?:not medically necessary|unproven|experimental|investigational)(?:.){0,2500}?(?:depress\w*|all other conditions|ANY other indi\w+)'}]}
+  failed_drugs: {label: Failed anti-seizure drugs, unit: drugs, stricter: high,
+    find: '(?:fail\w*,?[^.;]{0,80}?(?P<v>two|three|\d)(?: \(\d\))? or more|(?P<v2>more than one) (?:trial|anti))'}
+bone_growth:
+  failed_fusion: {label: Wait after a failed spinal fusion, unit: weeks, stricter: high, exclude: 'other than',
+    find: '(?:failed (?:spinal )?fusion)[^.;]{0,90}?(?P<v>\w+)(?: \(\d\))? (?P<u>month)s'}
+  fracture_gap: {label: Largest fracture gap, unit: cm, stricter: low, find: '(?:gap|separated)[^.;]{0,30}?(?:≤|less than(?: or equal to)?) ?(?P<v>\d) ?(?:cm|centimeter)'}
+npwt:
+  max_duration: {label: Usual maximum duration, unit: weeks, stricter: low,
+    find: '(?:maximum treatment duration is for (?P<v>\d+) (?P<u>month|week)s|(?P<v2>\d) (?P<u2>month)s \(including the time NPWT)'}
+  wound_age: {label: Wound present before home therapy, unit: days, stricter: high, find: '(?:present|presence of the ulcer) for at least (?P<v>\d+) (?P<u>day)s'}
+  dressing_kits: {label: Dressing kits per wound per month, unit: kits, stricter: low, find: 'maximum of (?P<v>\d+) dressing kits'}
+acupuncture:
+  annual_cap: {label: Treatments per year, unit: visits, stricter: low, find: 'No more than (?P<v>\d+) acupuncture treatments may be administered annually'}
+  pain_duration: {label: Pain duration before treatment, unit: weeks, stricter: high,
+    find: '(?:minimum (?P<v>\d+) (?P<u>week|month)s? duration|more than (?P<v2>\d+) (?P<u2>week|month)s|Lasting (?P<v3>\d+) (?P<u3>week|month)s or longer)'}
