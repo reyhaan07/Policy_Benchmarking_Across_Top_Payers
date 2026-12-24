@@ -84,13 +84,31 @@ def test_diff_reports_changed_criterion_and_codes():
     assert (d["facts"][0]["old"], d["facts"][0]["new"], d["codes_added"]) == (6, 13, ["36482"])
 
 
-def test_new_version_only_when_bytes_change(tmp_path, monkeypatch):
+def test_new_version_only_when_content_changes(tmp_path, monkeypatch):
     monkeypatch.setattr(ingest, "RAW", tmp_path)
     m = {}
     assert ingest.record_version(m, "k", {"url": "u"}, b"one", ".html")
     assert not ingest.record_version(m, "k", {"url": "u"}, b"one", ".html")
     assert ingest.record_version(m, "k", {"url": "u"}, b"two", ".html")
     assert len(m["k"]["versions"]) == 2
+
+
+def test_page_token_is_not_a_new_version(tmp_path, monkeypatch):
+    monkeypatch.setattr(ingest, "RAW", tmp_path)
+    page, m = "<html><script>t='{}'</script><input value='{}'><p>Wait {} months</p></html>", {}
+    assert ingest.record_version(m, "k", {"url": "u"}, page.format("a", "a", 3).encode(), ".html")
+    assert not ingest.record_version(m, "k", {"url": "u"}, page.format("b", "b", 3).encode(), ".html")
+    assert ingest.record_version(m, "k", {"url": "u"}, page.format("b", "b", 6).encode(), ".html")
+
+
+def test_logged_document_missing_from_disk_is_saved_again(tmp_path, monkeypatch):
+    monkeypatch.setattr(ingest, "RAW", tmp_path)
+    m = {}
+    ingest.record_version(m, "k", {"url": "u"}, b"one", ".html")
+    saved = tmp_path / m["k"]["versions"][0]["file"]
+    saved.unlink()
+    assert not ingest.record_version(m, "k", {"url": "u"}, b"one", ".html")
+    assert saved.read_bytes() == b"one" and len(m["k"]["versions"]) == 1
 
 
 def test_robots_block_is_respected(monkeypatch):

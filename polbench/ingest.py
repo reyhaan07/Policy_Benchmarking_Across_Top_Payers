@@ -10,6 +10,7 @@ from pathlib import Path
 
 import requests
 import yaml
+from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
@@ -42,18 +43,32 @@ def robots_for(host):
     return rp
 
 
+def fingerprint(content, suffix):
+    """Hash of the file, or of the visible text for HTML: page markup carries tokens that change on every request."""
+    if suffix == ".html":
+        soup = BeautifulSoup(content, "lxml")
+        for tag in soup(["script", "style", "noscript"]):
+            tag.decompose()
+        content = " ".join(soup.get_text(" ").split()).encode()
+    return hashlib.sha256(content).hexdigest()
+
+
 def record_version(manifest, key, meta, content, suffix):
-    """Append a version only when the bytes differ from the last one stored. Returns True if new."""
-    digest = hashlib.sha256(content).hexdigest()
+    """Append a version only when the content differs from the last one stored. Returns True if new.
+
+    The log is in the repository but the documents are not, so a file that is logged but absent is written again.
+    """
+    digest = fingerprint(content, suffix)
     entry = manifest.setdefault(key, {**meta, "versions": []})
     entry.update(meta)
     today = dt.date.today().isoformat()
     entry["last_checked"] = today
+    path = RAW / f"{key}__{digest[:12]}{suffix}"
+    if not path.exists():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(content)
     if entry["versions"] and entry["versions"][-1]["sha256"] == digest:
         return False
-    path = RAW / f"{key}__{digest[:12]}{suffix}"
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_bytes(content)
     entry["versions"].append({"sha256": digest, "fetched": today, "file": path.name, "bytes": len(content)})
     return True
 

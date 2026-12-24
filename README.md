@@ -51,7 +51,7 @@ All sources are free and open without a login. The full list of links is in `con
 
 | Step | File | What it does |
 |---|---|---|
-| Fetch | `polbench/ingest.py` | Downloads, hashes, and keeps a new version only when the content changes. `data/manifest.json` is the version log |
+| Fetch | `polbench/ingest.py` | Downloads, hashes, and keeps a new version only when the content changes. Web pages are hashed on their visible text, because their markup changes on every request. `data/manifest.json` is the version log |
 | Parse | `polbench/parse.py` | Splits each payer's layout into coverage and coding sections, keeping page numbers |
 | Medicare | `polbench/cms.py` | Reads NCDs, LCDs, billing articles and contractor states from the CMS files |
 | Extract | `polbench/extract.py` | Applies the patterns in `config/parameters.yaml`, then drops any fact whose quote is not in the source |

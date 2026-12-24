@@ -9,8 +9,8 @@
    {
     "bytes": 470177,
     "fetched": "2026-12-24",
-    "file": "aetna__acupuncture__acdf07d95f9e.html",
-    "sha256": "acdf07d95f9e8c24e4b6a5f010b3404e30a1c87cdaa8e61b543e46b639f5b3c9"
+    "file": "aetna__acupuncture__1fe7dc128b87.html",
+    "sha256": "1fe7dc128b87be0f111c2af684f703fe140a2c9755a4671048608c4dfe8bd1ca"
    }
   ]
  },
@@ -24,8 +24,8 @@
    {
     "bytes": 683030,
     "fetched": "2026-12-24",
-    "file": "aetna__bariatric__2e39d444bdbd.html",
-    "sha256": "2e39d444bdbde4a96873351d0d52ad4567b4ee8dfc7d9d38760405556e0ef0cd"
+    "file": "aetna__bariatric__fc9ea7928bbd.html",
+    "sha256": "fc9ea7928bbd7c68f8b2855c26dabab5d7e7b5bdcc2bfef5d3f3e4930cf4afe9"
    }
   ]
  },
@@ -39,8 +39,8 @@
    {
     "bytes": 101013,
     "fetched": "2026-12-24",
-    "file": "aetna__blepharoplasty__4a3a2990a68f.html",
-    "sha256": "4a3a2990a68f4a825ffa172c0522c0ec86cc6c0b7d12f55dffa56bcb3ff5c390"
+    "file": "aetna__blepharoplasty__8c132f23ca2b.html",
+    "sha256": "8c132f23ca2bdc150982a5cb1bb0be365e2f071fc7fac20b31afe77a1f5b1573"
    }
   ]
  },
@@ -54,8 +54,8 @@
    {
     "bytes": 157187,
     "fetched": "2026-12-24",
-    "file": "aetna__bone_growth__c8709b03965b.html",
-    "sha256": "c8709b03965ba6ab53c8eca4f826ce5ffbbc015e898bb98b70163acad63b9dfb"
+    "file": "aetna__bone_growth__b03f22cc8606.html",
+    "sha256": "b03f22cc8606a70335dbabc9c6c5080a97eee858436d7a6050f94a6236b20b10"
    }
   ]
  },
@@ -69,8 +69,8 @@
    {
     "bytes": 133911,
     "fetched": "2026-12-24",
-    "file": "aetna__breast_reduction__7a341a8e2f98.html",
-    "sha256": "7a341a8e2f981118748af8044b3767de2267192f26bc95cde455c79aa7912c3c"
+    "file": "aetna__breast_reduction__d6ab11e4712d.html",
+    "sha256": "d6ab11e4712d94a7bb92f25297f65ecf72ca756073a87cac99ee2a156e645e52"
    }
   ]
  },
@@ -84,8 +84,8 @@
    {
     "bytes": 302025,
     "fetched": "2026-12-24",
-    "file": "aetna__cochlear__bc7fee5ba8c6.html",
-    "sha256": "bc7fee5ba8c645b96beb70acac7367e06e31e921d77a7ca5e38fd615f45dba65"
+    "file": "aetna__cochlear__890c5ca2d1c6.html",
+    "sha256": "890c5ca2d1c6398140b627ce149656c015cbb907b2aeb518eb1dcdc36544aa57"
    }
   ]
  },
@@ -99,8 +99,8 @@
    {
     "bytes": 468807,
     "fetched": "2026-12-24",
-    "file": "aetna__hbo__0ee5b8944449.html",
-    "sha256": "0ee5b8944449a3e6a670ae54a41acc8f189ad067010a46c8cfabf64c92ff66c3"
+    "file": "aetna__hbo__bd8a719a429d.html",
+    "sha256": "bd8a719a429d718c6842fddd053aaaea339f311b97d36ddc1b35f2d2716c0e54"
    }
   ]
  },
@@ -114,8 +114,8 @@
    {
     "bytes": 267877,
     "fetched": "2026-12-24",
-    "file": "aetna__npwt__d95e5174049e.html",
-    "sha256": "d95e5174049ede5cb5d3ab30e2e827e05459cb82c2883c443d26ac3b07b14ea9"
+    "file": "aetna__npwt__19b8559b702a.html",
+    "sha256": "19b8559b702a80df64edebdcf6091cfeecbf19159e450cc20d280153177ad767"
    }
   ]
  },
@@ -129,8 +129,8 @@
    {
     "bytes": 194735,
     "fetched": "2026-12-24",
-    "file": "aetna__panniculectomy__33cff2d9764f.html",
-    "sha256": "33cff2d9764f634920b6670d889b443b2ab36e872248c08f4fab306f411e2e5b"
+    "file": "aetna__panniculectomy__3f4024b883ea.html",
+    "sha256": "3f4024b883ea79ddeb747b4c3bac0b3ccac9d1e80118591205a54c0ccf6987d0"
    }
   ]
  },
@@ -144,8 +144,8 @@
    {
     "bytes": 628052,
     "fetched": "2026-12-24",
-    "file": "aetna__tms__87fc55cd7d34.html",
-    "sha256": "87fc55cd7d34f1f4b90075578cd3905efa98dd8bb18e35a374ecdd5216835603"
+    "file": "aetna__tms__79855215b878.html",
+    "sha256": "79855215b87845da429aa25a51fd617bf113c4781e0c18fb48633b5b5df5a1ab"
    }
   ]
  },
@@ -159,8 +159,8 @@
    {
     "bytes": 394225,
     "fetched": "2026-12-24",
-    "file": "aetna__varicose__95130c9fe12d.html",
-    "sha256": "95130c9fe12d1acc05a82f2d9e0df51f38b98379b02095401c7205c43ffe04fe"
+    "file": "aetna__varicose__566d70f251dd.html",
+    "sha256": "566d70f251dde3b4a8a7c7cbad4f78a9c2dc79591b682074113de9bf71e5793b"
    }
   ]
  },
@@ -174,8 +174,8 @@
    {
     "bytes": 380381,
     "fetched": "2026-12-24",
-    "file": "aetna__vns__75d4b25522f6.html",
-    "sha256": "75d4b25522f647f0c23097f03cc059e016bdf3d2795b250cce99390e5f7eecb9"
+    "file": "aetna__vns__1586ac4bf686.html",
+    "sha256": "1586ac4bf68640ef0afde3e1d7b47419f6cc1497de3a088eb335c562e3c9f57b"
    }
   ]
  },
@@ -189,8 +189,8 @@
    {
     "bytes": 127013,
     "fetched": "2026-12-24",
-    "file": "anthem__acupuncture__6061b2d8cf7b.html",
-    "sha256": "6061b2d8cf7bc9338f1b0fe70b190b19693eb5d905971495990f5a21806727f5"
+    "file": "anthem__acupuncture__18b3d67556a0.html",
+    "sha256": "18b3d67556a0600f97d84151c4c3ade8b0b7dd55f8406db92e89101cee7a8aad"
    }
   ]
  },
@@ -204,14 +204,14 @@
    {
     "bytes": 238399,
     "fetched": "2026-12-24",
-    "file": "anthem__bariatric__e53bd329b727.html",
-    "sha256": "e53bd329b7273a97996c0469b143af37b9af1155dcbe3405778b0cbc102b0d6b"
+    "file": "anthem__bariatric__f0743d1e2cab.html",
+    "sha256": "f0743d1e2cab589e4843b152189b43e20d5631912a08693cd2d00c082eccdc2c"
    },
    {
     "bytes": 238522,
     "fetched": "2026-12-24",
-    "file": "anthem__bariatric__fb1bebafaba8.html",
-    "sha256": "fb1bebafaba8a1435126b8c71fc1cdbb97472c44f2a89682678670dfcff76f66"
+    "file": "anthem__bariatric__f0743d1e2cab.html",
+    "sha256": "f0743d1e2cab589e4843b152189b43e20d5631912a08693cd2d00c082eccdc2c"
    }
   ]
  },
@@ -225,8 +225,8 @@
    {
     "bytes": 73161,
     "fetched": "2026-12-24",
-    "file": "anthem__blepharoplasty__f908d006c947.html",
-    "sha256": "f908d006c947a35c4047e6ec8e1a240f9ad9add84a96dbf5dea9d8d1191c4753"
+    "file": "anthem__blepharoplasty__4dabd27c90c8.html",
+    "sha256": "4dabd27c90c86be3720220c0c96c443d28c42902420af8a4b6b73233f56519c7"
    }
   ]
  },
@@ -240,8 +240,8 @@
    {
     "bytes": 90007,
     "fetched": "2026-12-24",
-    "file": "anthem__breast_reduction__ed94123d1031.html",
-    "sha256": "ed94123d10317bcd2bdb6e5787fc363c424c5017fe83ce9e404229576041838b"
+    "file": "anthem__breast_reduction__3a65b582e75e.html",
+    "sha256": "3a65b582e75eb93a15eb943ca89c98ee6307598d7eb941829b9447e9fa2a6da3"
    }
   ]
  },
@@ -255,8 +255,8 @@
    {
     "bytes": 171641,
     "fetched": "2026-12-24",
-    "file": "anthem__cochlear__01a6a8acc938.html",
-    "sha256": "01a6a8acc9381a5614b39098d9b434d3303f5dab2f3cf2ff002fff0a817f0f53"
+    "file": "anthem__cochlear__8346f81f4fb7.html",
+    "sha256": "8346f81f4fb7d3c39850a1feb364459ab12e132f78c721f139833dec4a708864"
    }
   ]
  },
@@ -270,8 +270,8 @@
    {
     "bytes": 116485,
     "fetched": "2026-12-24",
-    "file": "anthem__hbo__27c9a1156a71.html",
-    "sha256": "27c9a1156a716cdd9184cbd955732388292c111821fba05cd044c5f125e5d82b"
+    "file": "anthem__hbo__ff3b0b049248.html",
+    "sha256": "ff3b0b04924833b3283ff352fb3a96bf40080dffb87a851611ee3bcb71c0cfff"
    }
   ]
  },
@@ -285,8 +285,8 @@
    {
     "bytes": 87337,
     "fetched": "2026-12-24",
-    "file": "anthem__npwt__89900d7c7833.html",
-    "sha256": "89900d7c7833737add04b07b7ceaef1efc5a751c4c77605da0cb293060c709c1"
+    "file": "anthem__npwt__44216a876506.html",
+    "sha256": "44216a876506bd829a6a0189b99f5f2235745b5c925036b21a7e5f51b8abb0ee"
    }
   ]
  },
@@ -300,8 +300,8 @@
    {
     "bytes": 63961,
     "fetched": "2026-12-24",
-    "file": "anthem__panniculectomy__311cb8ce0415.html",
-    "sha256": "311cb8ce0415d70c0777db1d85411f8514f321923b2b75074a983f10e05ae678"
+    "file": "anthem__panniculectomy__0966e0b69c15.html",
+    "sha256": "0966e0b69c153a2ed08392e983c6193b8507243f4cd855d77d39e5ae80410ef6"
    }
   ]
  },
@@ -315,8 +315,8 @@
    {
     "bytes": 115526,
     "fetched": "2026-12-24",
-    "file": "anthem__vns__b6846396491c.html",
-    "sha256": "b6846396491cd61a6e78a700b6c71387d8c4afd099d042b6c7249e9ccb8f03f8"
+    "file": "anthem__vns__ca189af2e711.html",
+    "sha256": "ca189af2e71170d8eaae986229c79d685f7bfe2b443f1a3cf45567275155e540"
    }
   ]
  },
@@ -540,8 +540,8 @@
    {
     "bytes": 134939,
     "fetched": "2026-12-24",
-    "file": "history__cochlear__245v2__df9760ab5d43.html",
-    "sha256": "df9760ab5d43f2ce8eb0cfb0da24dc7a91b316397c5ec248a78dbca2bfa7e377"
+    "file": "history__cochlear__245v2__f6060369a681.html",
+    "sha256": "f6060369a681b4853918b9045798adf7725748ed53b6fd21efbf89d6a7fe377b"
    }
   ]
  },
