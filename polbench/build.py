@@ -53,26 +53,42 @@ def history(cfg, records):
     return out
 
 
-def run():
-    cfg, manifest = load_config(), load_manifest()
-    topics = cfg["topics"]
-    records = [payer_record(e, k, cfg) for k, e in sorted(manifest.items()) if e["payer"] in cfg["payers"]]
+def payer_records(cfg, manifest):
+    return [payer_record(e, k, cfg) for k, e in sorted(manifest.items()) if e["payer"] in cfg["payers"]]
+
+
+def cms_records(topics):
+    records = []
     lcds = cms.lcd_records({i for t in topics.values() for i in t.get("lcd", [])})
     ncds = cms.ncd_records({t["ncd"] for t in topics.values() if "ncd" in t})
     for t, meta in topics.items():
         if "ncd" in meta:
             records.append(cms_record(ncds[meta["ncd"]], t, meta["ncd"]))
         records += [cms_record(lcds[i], t, i) for i in meta.get("lcd", []) if i in lcds]
-    states = sorted(cms.STATES)
-    result = {
+    return records
+
+
+def assemble(cfg, records, changes, accuracy):
+    """Everything the dashboard shows, worked out from the records."""
+    topics, states = cfg["topics"], sorted(cms.STATES)
+    return {
         "topics": {t: m["name"] for t, m in topics.items()}, "payers": {k: p["name"] for k, p in cfg["payers"].items()},
         "parameters": {t: {f: {k: s.get(k) for k in ("label", "unit", "stricter")} for f, s in ps.items()} for t, ps in extract.PARAMS.items()},
         "states": states, "scores": benchmark.topic_scores(topics, records, states),
         "findings": benchmark.findings(topics, records, states), "code_conflicts": benchmark.code_conflicts(topics, records),
-        "changes": history(cfg, records), "accuracy": evaluate.run(records), "records": records}
+        "changes": changes, "accuracy": accuracy, "records": records}
+
+
+def page(result, template):
+    data = json.dumps(result, default=list, separators=(",", ":")).replace("</", "<\\/")
+    return template.replace("/*DATA*/null", data)
+
+
+def run():
+    cfg = load_config()
+    records = payer_records(cfg, load_manifest()) + cms_records(cfg["topics"])
+    result = assemble(cfg, records, history(cfg, records), evaluate.run(records))
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "benchmark.json").write_text(json.dumps(result, indent=1, default=list))
-    html = (ROOT / "dashboard" / "template.html").read_text()
-    data = json.dumps(result, default=list, separators=(",", ":")).replace("</", "<\\/")
-    (ROOT / "dashboard" / "index.html").write_text(html.replace("/*DATA*/null", data))
+    (ROOT / "dashboard" / "index.html").write_text(page(result, (ROOT / "dashboard" / "template.html").read_text()))
     return result
