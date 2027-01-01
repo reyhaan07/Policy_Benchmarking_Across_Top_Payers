@@ -145,11 +145,14 @@ def run(now=None):
 def main():
     result, events = run()
     live = result["live"]
-    print(f"{live['checked']} of {live['total']} policies checked, {len(events)} changed, {len(live['problems'])} need attention")
+    print(f"{live['checked']} of {live['total']} policies checked, {len(events)} changed, {len(live['problems'])} need attention, {len(result['findings'])} differences")
     for e in events:
-        print(f"  {e['kind']:<9} {e['name']}, {result['topics'][e['topic']]}")
+        print(f"  {e['kind']:<9} {e['name']}, {result['topics'][e['topic']]}, effective {e.get('old_effective')} -> {e.get('new_effective')}")
         for f in e["facts"]:
             print(f"            {f['label']}: {f['old']} -> {f['new']}")
+        for label in ("codes_added", "codes_removed"):
+            if e[label]:
+                print(f"            {label.replace('_', ' ')}: {', '.join(e[label])}")
     for p in live["problems"]:
         print(f"  ATTENTION {p['key']}: {p['reason']}")
     # the page is already written; a failing exit makes GitHub email the owner
