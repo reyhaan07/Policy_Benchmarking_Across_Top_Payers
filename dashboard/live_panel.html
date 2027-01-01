@@ -1,0 +1,18 @@
+<section class="card" id="live"><h2>Policy updates</h2><p class="sub" id="live-status"></p><div id="live-log"></div><div id="live-problems"></div></section>
+<!--SCRIPT--><script>
+(()=>{const L=D.live,name=e=>`${e.name}: ${D.topics[e.topic]}`,link=e=>`<a href="${esc(e.url)}" target="_blank" rel="noopener">Open the policy</a>`;
+const day=s=>s?new Date(s.slice(0,10)+"T00:00:00Z").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"}):"an unknown date";
+const hours=(Date.now()-new Date(L.checked_at))/36e5;
+$("live-status").innerHTML=`Last checked ${esc(new Date(L.checked_at).toLocaleString("en-GB",{day:"numeric",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit",timeZoneName:"short"}))}. ${L.checked} of ${L.total} policies read from their source. This page checks every policy once a day.`+(hours>48?` <b class="looser">The daily check has not run for ${Math.floor(hours/24)} days, so this page may be out of date.</b>`:"");
+const text={wording:"Wording or date changed. None of the compared values changed.",added:"New policy added to the comparison.",withdrawn:"No longer published by the source, so it has been removed from the comparison.",states:"The states this policy covers changed."};
+const value=(v,u)=>v===null||v===undefined?"not stated":fmt(v,u);
+const body=e=>{let h=e.facts.map(f=>`<div>${esc(f.field==="decision"?"Coverage":f.label||f.field)}: <b>${esc(value(f.old,f.unit))}</b> became <b>${esc(value(f.new,f.unit))}</b></div><details><summary class="meta">Read both versions</summary><blockquote><b>Before</b> ${esc(f.old_quote||"Not stated")}</blockquote><blockquote><b>Now</b> ${esc(f.new_quote||"Not stated")}</blockquote></details>`).join("");
+ if(e.codes_added.length)h+=`<div>Codes added: ${esc(e.codes_added.join(", "))}</div>`;if(e.codes_removed.length)h+=`<div>Codes removed: ${esc(e.codes_removed.join(", "))}</div>`;
+ if((e.states_added||[]).length)h+=`<div>States added: ${esc(e.states_added.join(", "))}</div>`;if((e.states_removed||[]).length)h+=`<div>States removed: ${esc(e.states_removed.join(", "))}</div>`;
+ return h||`<div>${text[e.kind]||""}</div>`};
+const item=e=>`<div class="find"><b>${esc(name(e))}</b><span class="meta">Found ${day(e.date)}. ${link(e)}</span>${body(e)}</div>`;
+$("live-log").innerHTML=L.log.length?L.log.slice(0,5).map(item).join("")+(L.log.length>5?`<details><summary class="meta">Show ${L.log.length-5} earlier updates</summary>${L.log.slice(5).map(item).join("")}</details>`:""):`<p class="none">No policy has changed since ${day(L.since)}.</p>`;
+if(L.problems.length)$("live-problems").innerHTML=`<details><summary><b>${L.problems.length} ${L.problems.length===1?"policy needs":"policies need"} a manual check</b></summary>${L.problems.map(p=>`<div class="find"><b>${esc(name(p))}</b><span class="meta">Showing the version from ${day(p.last_good)}. ${link(p)}</span><div>${esc(p.reason[0].toUpperCase()+p.reason.slice(1))}.</div></div>`).join("")}</details>`;
+$("accs").textContent="Measured once, on the December 2026 versions of 24 labelled policies. It is not measured again after an automatic update.";
+})();
+</script>

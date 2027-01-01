@@ -46,6 +46,15 @@ python -m polbench all
 python -m pytest -q
 ```
 
+## Daily updates
+
+`.github/workflows/update-policies.yml` runs `python -m polbench update` once a day. It downloads every policy again, compares it with the last version, and writes a fresh dashboard with a "Policy updates" panel: the old value, the new value and the sentence behind each.
+
+- Results go to the `live-updates` branch. The files in `data/` and `dashboard/` on this branch are the submitted version and are not changed.
+- If a policy cannot be downloaded, or its rules can no longer be found on the page, the last good version stays and the policy is listed for a manual check.
+- To put the live page online, set GitHub Pages to deploy from the `live-updates` branch.
+- GitHub runs the schedule only from the default branch, and pauses it if a public repository has no activity for 60 days.
+
 ## Data
 
 All sources are free and open without a login. The full list of links is in `config/sources.yaml`.
@@ -74,6 +83,7 @@ All sources are free and open without a login. The full list of links is in `con
 | Medicare | `polbench/cms.py` | Reads NCDs, LCDs, billing articles and contractor states from the CMS files |
 | Extract | `polbench/extract.py` | Applies the patterns in `config/parameters.yaml`, then drops any fact whose quote is not in the source |
 | Compare | `polbench/benchmark.py` | Picks the baseline per state, scores differences, finds code conflicts, compares versions |
+| Update | `polbench/update.py` | Daily check: logs what changed and refreshes the live page |
 | Measure | `polbench/evaluate.py` | Precision and recall against `gold/labels.yaml` |
 
 Results are written to `data/processed/benchmark.json` and `dashboard/index.html`. Each fact in the JSON holds its value, unit, quote, section, page (PDF only), position in the source text and confidence.
@@ -85,7 +95,7 @@ dashboard/   page template and the finished dashboard
 docs/        slides and screenshot
 gold/        reference labels
 polbench/    pipeline code
-tests/       22 tests, no network needed
+tests/       33 tests, no network needed
 ```
 
 **Variation score.** For each criterion: 0 if all sources agree, otherwise 50 to 100 by relative distance. A service's score is the average, plus 30 if payers disagree on whether it is covered at all.
