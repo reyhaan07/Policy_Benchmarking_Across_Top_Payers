@@ -1,7 +1,7 @@
 {
  "aetna__acupuncture": {
   "format": "html",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "aetna",
   "topic": "acupuncture",
   "url": "https://www.aetna.com/cpb/medical/data/100_199/0135.html",
@@ -16,7 +16,7 @@
  },
  "aetna__bariatric": {
   "format": "html",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "aetna",
   "topic": "bariatric",
   "url": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
@@ -31,7 +31,7 @@
  },
  "aetna__blepharoplasty": {
   "format": "html",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "aetna",
   "topic": "blepharoplasty",
   "url": "https://www.aetna.com/cpb/medical/data/1_99/0084.html",
@@ -46,7 +46,7 @@
  },
  "aetna__bone_growth": {
   "format": "html",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "aetna",
   "topic": "bone_growth",
   "url": "https://www.aetna.com/cpb/medical/data/300_399/0343.html",
@@ -61,7 +61,7 @@
  },
  "aetna__breast_reduction": {
   "format": "html",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "aetna",
   "topic": "breast_reduction",
   "url": "https://www.aetna.com/cpb/medical/data/1_99/0017.html",
@@ -76,7 +76,7 @@
  },
  "aetna__cochlear": {
   "format": "html",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "aetna",
   "topic": "cochlear",
   "url": "https://www.aetna.com/cpb/medical/data/1_99/0013.html",
@@ -91,7 +91,7 @@
  },
  "aetna__hbo": {
   "format": "html",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "aetna",
   "topic": "hbo",
   "url": "https://www.aetna.com/cpb/medical/data/100_199/0172.html",
@@ -106,7 +106,7 @@
  },
  "aetna__npwt": {
   "format": "html",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "aetna",
   "topic": "npwt",
   "url": "https://www.aetna.com/cpb/medical/data/300_399/0334.html",
@@ -121,7 +121,7 @@
  },
  "aetna__panniculectomy": {
   "format": "html",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "aetna",
   "topic": "panniculectomy",
   "url": "https://www.aetna.com/cpb/medical/data/200_299/0211.html",
@@ -136,7 +136,7 @@
  },
  "aetna__tms": {
   "format": "html",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "aetna",
   "topic": "tms",
   "url": "https://www.aetna.com/cpb/medical/data/400_499/0469.html",
@@ -151,7 +151,7 @@
  },
  "aetna__varicose": {
   "format": "html",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "aetna",
   "topic": "varicose",
   "url": "https://www.aetna.com/cpb/medical/data/1_99/0050.html",
@@ -166,7 +166,7 @@
  },
  "aetna__vns": {
   "format": "html",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "aetna",
   "topic": "vns",
   "url": "https://www.aetna.com/cpb/medical/data/100_199/0191.html",
@@ -181,7 +181,7 @@
  },
  "anthem__acupuncture": {
   "format": "html",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "anthem",
   "topic": "acupuncture",
   "url": "https://www.anthem.com/medpolicies/abc/active/gl_pw_a050137.html",
@@ -196,7 +196,7 @@
  },
  "anthem__bariatric": {
   "format": "html",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "anthem",
   "topic": "bariatric",
   "url": "https://www.anthem.com/medpolicies/abc/active/gl_pw_d085821.html",
@@ -217,7 +217,7 @@
  },
  "anthem__blepharoplasty": {
   "format": "html",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "anthem",
   "topic": "blepharoplasty",
   "url": "https://www.anthem.com/medpolicies/abc/active/gl_pw_a051144.html",
@@ -232,7 +232,7 @@
  },
  "anthem__breast_reduction": {
   "format": "html",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "anthem",
   "topic": "breast_reduction",
   "url": "https://www.anthem.com/medpolicies/abc/active/gl_pw_d073867.html",
@@ -247,7 +247,7 @@
  },
  "anthem__cochlear": {
   "format": "html",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "anthem",
   "topic": "cochlear",
   "url": "https://www.anthem.com/medpolicies/abc/active/gl_pw_d083867.html",
@@ -262,7 +262,7 @@
  },
  "anthem__hbo": {
   "format": "html",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "anthem",
   "topic": "hbo",
   "url": "https://www.anthem.com/medpolicies/abc/active/gl_pw_d083866.html",
@@ -277,7 +277,7 @@
  },
  "anthem__npwt": {
   "format": "html",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "anthem",
   "topic": "npwt",
   "url": "https://www.anthem.com/medpolicies/abc/active/gl_pw_e001129.html",
@@ -292,7 +292,7 @@
  },
  "anthem__panniculectomy": {
   "format": "html",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "anthem",
   "topic": "panniculectomy",
   "url": "https://www.anthem.com/dam/medpolicies/abcbs/active/guidelines/gl_pw_d091801.html",
@@ -307,7 +307,7 @@
  },
  "anthem__vns": {
   "format": "html",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "anthem",
   "topic": "vns",
   "url": "https://www.anthem.com/medpolicies/abc/active/gl_pw_e002906.html",
@@ -322,7 +322,7 @@
  },
  "cigna__acupuncture": {
   "format": "pdf",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "cigna",
   "topic": "acupuncture",
   "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/cpg024_acupuncture.pdf",
@@ -337,7 +337,7 @@
  },
  "cigna__bariatric": {
   "format": "pdf",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "cigna",
   "topic": "bariatric",
   "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
@@ -352,7 +352,7 @@
  },
  "cigna__blepharoplasty": {
   "format": "pdf",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "cigna",
   "topic": "blepharoplasty",
   "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0045_coveragepositioncriteria_blepharoplasty.pdf",
@@ -367,7 +367,7 @@
  },
  "cigna__bone_growth": {
   "format": "pdf",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "cigna",
   "topic": "bone_growth",
   "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0084_coveragepositioncriteria_bone_growth_stimulators.pdf",
@@ -382,7 +382,7 @@
  },
  "cigna__breast_reduction": {
   "format": "pdf",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "cigna",
   "topic": "breast_reduction",
   "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0152_coveragepositioncriteria_reduction_mammoplasty_for_macromastia.pdf",
@@ -397,7 +397,7 @@
  },
  "cigna__cochlear": {
   "format": "pdf",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "cigna",
   "topic": "cochlear",
   "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0190_coveragepositioncriteria_cochlear_and_auditory_brainstem_implants.pdf",
@@ -412,7 +412,7 @@
  },
  "cigna__hbo": {
   "format": "pdf",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "cigna",
   "topic": "hbo",
   "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0053_coveragepositioncriteria_hyperbaric_oxygen.pdf",
@@ -427,7 +427,7 @@
  },
  "cigna__npwt": {
   "format": "pdf",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "cigna",
   "topic": "npwt",
   "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0064_coveragepositioncriteria_negative_pressure_vac.pdf",
@@ -442,7 +442,7 @@
  },
  "cigna__panniculectomy": {
   "format": "pdf",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "cigna",
   "topic": "panniculectomy",
   "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0027_coveragepositioncriteria_abdominoplasty_and_panniculectomy.pdf",
@@ -457,7 +457,7 @@
  },
  "cigna__tms": {
   "format": "pdf",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "cigna",
   "topic": "tms",
   "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/en_mm_0383_coveragepositioncriteria_transcranial_magnetic_stimulation.pdf",
@@ -472,7 +472,7 @@
  },
  "cigna__vns": {
   "format": "pdf",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "cigna",
   "topic": "vns",
   "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0350_coveragepositioncriteria_vagus_nerve_stimulation.pdf",
@@ -487,7 +487,7 @@
  },
  "cms__article": {
   "format": "zip",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "cms",
   "topic": "article",
   "url": "https://downloads.cms.gov/medicare-coverage-database/downloads/exports/current_article.zip",
@@ -508,7 +508,7 @@
  },
  "cms__lcd": {
   "format": "zip",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "cms",
   "topic": "lcd",
   "url": "https://downloads.cms.gov/medicare-coverage-database/downloads/exports/current_lcd.zip",
@@ -529,7 +529,7 @@
  },
  "cms__ncd": {
   "format": "zip",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "cms",
   "topic": "ncd",
   "url": "https://downloads.cms.gov/medicare-coverage-database/downloads/exports/ncd.zip",
@@ -550,7 +550,7 @@
  },
  "history__cochlear__245v2": {
   "format": "html",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "history",
   "topic": "cochlear",
   "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=245&ncdver=2",
@@ -565,7 +565,7 @@
  },
  "uhc__acupuncture": {
   "format": "pdf",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "uhc",
   "topic": "acupuncture",
   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Acupuncture-Policy.pdf",
@@ -580,7 +580,7 @@
  },
  "uhc__bariatric": {
   "format": "pdf",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "uhc",
   "topic": "bariatric",
   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
@@ -595,7 +595,7 @@
  },
  "uhc__bone_growth": {
   "format": "pdf",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "uhc",
   "topic": "bone_growth",
   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/electrical-ultrasound-bone-growth-stimulators.pdf",
@@ -610,7 +610,7 @@
  },
  "uhc__breast_reduction": {
   "format": "pdf",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "uhc",
   "topic": "breast_reduction",
   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/breast-reduction-surgery.pdf",
@@ -625,7 +625,7 @@
  },
  "uhc__cochlear": {
   "format": "pdf",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "uhc",
   "topic": "cochlear",
   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/cochlear-implants.pdf",
@@ -646,7 +646,7 @@
  },
  "uhc__hbo": {
   "format": "pdf",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "uhc",
   "topic": "hbo",
   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/hyperbaric-topical-oxygen-therapy.pdf",
@@ -661,7 +661,7 @@
  },
  "uhc__npwt": {
   "format": "pdf",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "uhc",
   "topic": "npwt",
   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/negative-pressure-wound-therapy.pdf",
@@ -676,7 +676,7 @@
  },
  "uhc__panniculectomy": {
   "format": "pdf",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "uhc",
   "topic": "panniculectomy",
   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/panniculectomy-body-contouring-procedures.pdf",
@@ -691,7 +691,7 @@
  },
  "uhc__tms": {
   "format": "pdf",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "uhc",
   "topic": "tms",
   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/transcranial-magnetic-stimulation.pdf",
@@ -706,7 +706,7 @@
  },
  "uhc__varicose": {
   "format": "pdf",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "uhc",
   "topic": "varicose",
   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/surgical-ablative-procedures-venous-insufficiency-varicose-veins.pdf",
@@ -727,7 +727,7 @@
  },
  "uhc__vns": {
   "format": "pdf",
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-02",
   "payer": "uhc",
   "topic": "vns",
   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/vagus-nerve-stimulation.pdf",

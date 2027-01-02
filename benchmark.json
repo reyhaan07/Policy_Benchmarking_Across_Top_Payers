@@ -2967,7 +2967,7 @@
     "section": "Coding",
     "pages": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "aetna__bariatric",
@@ -3403,7 +3403,7 @@
     "section": "Coding",
     "pages": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "aetna__blepharoplasty",
@@ -3642,7 +3642,7 @@
     "section": "Coding",
     "pages": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "aetna__bone_growth",
@@ -3869,7 +3869,7 @@
     "section": "Coding",
     "pages": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "aetna__breast_reduction",
@@ -4079,7 +4079,7 @@
     "section": "Coding",
     "pages": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "aetna__cochlear",
@@ -4377,7 +4377,7 @@
     "section": "Coding",
     "pages": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "aetna__hbo",
@@ -5103,7 +5103,7 @@
     "section": "Coding",
     "pages": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "aetna__npwt",
@@ -5790,7 +5790,7 @@
     "section": "Coding",
     "pages": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "aetna__panniculectomy",
@@ -6142,7 +6142,7 @@
     "section": "Coding",
     "pages": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "aetna__tms",
@@ -6553,7 +6553,7 @@
     "section": "Coding",
     "pages": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "aetna__varicose",
@@ -6842,7 +6842,7 @@
     "section": "Coding",
     "pages": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "aetna__vns",
@@ -7159,7 +7159,7 @@
     "section": "Coding",
     "pages": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "anthem__acupuncture",
@@ -7256,7 +7256,7 @@
     "section": "Coding",
     "pages": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "anthem__bariatric",
@@ -7435,7 +7435,7 @@
     "section": "Coding",
     "pages": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "anthem__blepharoplasty",
@@ -7593,7 +7593,7 @@
     "section": "Coding",
     "pages": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "anthem__breast_reduction",
@@ -7693,7 +7693,7 @@
     "section": "Coding",
     "pages": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "anthem__cochlear",
@@ -7816,7 +7816,7 @@
     "section": "Coding",
     "pages": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "anthem__hbo",
@@ -8046,7 +8046,7 @@
     "section": "Coding",
     "pages": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "anthem__npwt",
@@ -8149,7 +8149,7 @@
     "section": "Coding",
     "pages": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "anthem__panniculectomy",
@@ -8277,7 +8277,7 @@
     "section": "Coding",
     "pages": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "anthem__vns",
@@ -8423,7 +8423,7 @@
     "section": "Coding",
     "pages": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cigna__acupuncture",
@@ -8796,7 +8796,7 @@
      3
     ]
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cigna__bariatric",
@@ -9021,7 +9021,7 @@
      13
     ]
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cigna__blepharoplasty",
@@ -9186,7 +9186,7 @@
      5
     ]
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cigna__bone_growth",
@@ -9318,7 +9318,7 @@
      4
     ]
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cigna__breast_reduction",
@@ -9465,7 +9465,7 @@
      4
     ]
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cigna__cochlear",
@@ -9624,7 +9624,7 @@
      4
     ]
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cigna__hbo",
@@ -9758,7 +9758,7 @@
      4
     ]
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cigna__npwt",
@@ -9881,7 +9881,7 @@
      3
     ]
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cigna__panniculectomy",
@@ -10044,7 +10044,7 @@
      4
     ]
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cigna__tms",
@@ -10202,7 +10202,7 @@
      4
     ]
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cigna__vns",
@@ -10367,7 +10367,7 @@
      3
     ]
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__acupuncture__373",
@@ -10477,7 +10477,7 @@
     "section": "",
     "status": {}
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__bariatric__33411",
@@ -10812,7 +10812,7 @@
      "43847": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__bariatric__34576",
@@ -11427,7 +11427,7 @@
      "43775": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__bariatric__35022",
@@ -11779,7 +11779,7 @@
      "43888": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__bariatric__57",
@@ -11877,7 +11877,7 @@
     "section": "",
     "status": {}
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__blepharoplasty__33944",
@@ -12194,7 +12194,7 @@
      "67924": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__blepharoplasty__34028",
@@ -12410,7 +12410,7 @@
      "67924": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__blepharoplasty__34194",
@@ -12513,7 +12513,7 @@
      "67909": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__blepharoplasty__34411",
@@ -12795,7 +12795,7 @@
      "67924": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__blepharoplasty__34528",
@@ -13085,7 +13085,7 @@
      "67908": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__blepharoplasty__35004",
@@ -13312,7 +13312,7 @@
      "67924": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__bone_growth__33796",
@@ -13410,7 +13410,7 @@
     "section": "Billing article A52513, A55426, A59402",
     "status": {}
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__bone_growth__65",
@@ -13508,7 +13508,7 @@
     "section": "",
     "status": {}
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__breast_reduction__33428",
@@ -14436,7 +14436,7 @@
      "E0486": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__breast_reduction__35001",
@@ -14541,7 +14541,7 @@
      "19318": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__breast_reduction__35090",
@@ -14808,7 +14808,7 @@
      "30520": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__breast_reduction__38914",
@@ -15064,7 +15064,7 @@
      "30520": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__breast_reduction__39051",
@@ -15486,7 +15486,7 @@
      "Q2028": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__breast_reduction__39506",
@@ -15909,7 +15909,7 @@
      "Q2028": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__cochlear__245",
@@ -16007,7 +16007,7 @@
     "section": "",
     "status": {}
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__hbo__12",
@@ -16117,7 +16117,7 @@
     "section": "",
     "status": {}
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__npwt__33821",
@@ -16239,7 +16239,7 @@
     "section": "Billing article A52511, A55426",
     "status": {}
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__panniculectomy__33428",
@@ -17203,7 +17203,7 @@
      "E0486": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__panniculectomy__35090",
@@ -17494,7 +17494,7 @@
      "30520": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__panniculectomy__38914",
@@ -17774,7 +17774,7 @@
      "30520": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__panniculectomy__39051",
@@ -18220,7 +18220,7 @@
      "Q2028": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__panniculectomy__39506",
@@ -18667,7 +18667,7 @@
      "Q2028": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__tms__33398",
@@ -18735,7 +18735,7 @@
      "90869": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__tms__34522",
@@ -18794,7 +18794,7 @@
      "90869": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__tms__34641",
@@ -18858,7 +18858,7 @@
      "90869": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__tms__34869",
@@ -18925,7 +18925,7 @@
      "90869": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__tms__34998",
@@ -18995,7 +18995,7 @@
      "90869": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__tms__36469",
@@ -19055,7 +19055,7 @@
      "90869": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__tms__37086",
@@ -19126,7 +19126,7 @@
      "90869": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__varicose__33575",
@@ -19277,7 +19277,7 @@
      "37799": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__varicose__34082",
@@ -19427,7 +19427,7 @@
      "93971": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__varicose__34209",
@@ -19608,7 +19608,7 @@
      "93971": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__varicose__34536",
@@ -19772,7 +19772,7 @@
      "93971": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__varicose__39121",
@@ -19925,7 +19925,7 @@
      "37785": "covered"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "cms__vns__230",
@@ -20023,7 +20023,7 @@
     "section": "",
     "status": {}
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "uhc__acupuncture",
@@ -20111,7 +20111,7 @@
     "section": "Coding",
     "pages": []
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "uhc__bariatric",
@@ -20313,7 +20313,7 @@
      6
     ]
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "uhc__bone_growth",
@@ -20468,7 +20468,7 @@
      3
     ]
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "uhc__breast_reduction",
@@ -20600,7 +20600,7 @@
      2
     ]
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "uhc__cochlear",
@@ -20748,7 +20748,7 @@
      2
     ]
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "uhc__hbo",
@@ -20872,7 +20872,7 @@
      2
     ]
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "uhc__npwt",
@@ -21010,7 +21010,7 @@
      3
     ]
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "uhc__panniculectomy",
@@ -21148,7 +21148,7 @@
      2
     ]
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "uhc__tms",
@@ -21280,7 +21280,7 @@
      2
     ]
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "uhc__varicose",
@@ -21447,7 +21447,7 @@
      4
     ]
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "key": "uhc__vns",
@@ -21632,11 +21632,11 @@
      3
     ]
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   }
  ],
  "live": {
-  "checked_at": "2027-01-01T19:08:13Z",
+  "checked_at": "2027-01-02T04:57:29Z",
   "since": "2027-01-01",
   "checked": 83,
   "total": 83,
